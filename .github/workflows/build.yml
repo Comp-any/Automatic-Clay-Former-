@@ -109,7 +109,7 @@ jobs:
             exit 1
           fi
 
-      # A real server with the mod and Vintage Doctor (from the Mod DB), driven from its console: Automatic Clay
+      # A real server with the mod and Vintage Doctor (get-doctor.sh), driven from its console: Automatic Clay
       # Former's cards, page, item card, fix and JSON file have to show up in the doctor's answers. The server's
       # settings file starts out broken on purpose, so the doctor has a known problem of the mod's to explain.
       - name: Run a server with Vintage Doctor
@@ -120,12 +120,11 @@ jobs:
           data="$RUNNER_TEMP/vsdata"
           mkdir -p "$data/Mods" "$data/ModConfig"
           cp release/*.zip "$data/Mods/"
-          curl -fsSL "https://mods.vintagestory.at/api/v2/mods/install-information?ids=vintagedoctor&gv=1.22.7" -o doctor.json
-          url=$(jq -r '.data.vintagedoctor.fileUrl // empty' doctor.json)
-          name=$(jq -r '.data.vintagedoctor.fileName // empty' doctor.json)
-          if [ -z "$url" ]; then echo "::error title=Server test::Vintage Doctor isn't on the Mod DB for $VS_VERSION"; cat doctor.json; exit 1; fi
-          case "$url" in http*) ;; *) url="https://mods.vintagestory.at$url";; esac
-          curl -fsSL --retry 3 -o "$data/Mods/$name" "$url" || { echo "::error title=Server test::couldn't download $url"; exit 1; }
+          # The newest Vintage Doctor release from GitHub, else the saved copy (doctor-version.txt says which)
+          doctor=$(DOCTOR_NOTE=results/doctor-version.txt bash .github/scripts/get-doctor.sh)
+          if [ -z "$doctor" ]; then echo "::error title=Server test::Vintage Doctor could not be downloaded and there is no saved copy"; exit 1; fi
+          name=$(basename "$doctor")
+          cp "$doctor" "$data/Mods/"
           ls -la "$data/Mods" | tee results/mods.txt
           echo '{ "AllowAutomaticForming": true,' > "$data/ModConfig/AutomaticClayFormerServer.json"   # broken on purpose
 
