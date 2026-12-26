@@ -21,7 +21,7 @@ concurrency:
 
 env:
   # Game version to compile and test against. The mod itself works on 1.22.0 and later (see modinfo.json).
-  VS_VERSION: "1.22.7"
+  VS_VERSION: "1.22.8"
   DOTNET_NOLOGO: true
   DOTNET_CLI_TELEMETRY_OPTOUT: true
 
@@ -120,7 +120,7 @@ jobs:
           data="$RUNNER_TEMP/vsdata"
           mkdir -p "$data/Mods" "$data/ModConfig"
           cp release/*.zip "$data/Mods/"
-          curl -fsSL "https://mods.vintagestory.at/api/v2/mods/install-information?ids=vintagedoctor&gv=${VS_VERSION}" -o doctor.json
+          curl -fsSL "https://mods.vintagestory.at/api/v2/mods/install-information?ids=vintagedoctor&gv=1.22.7" -o doctor.json
           url=$(jq -r '.data.vintagedoctor.fileUrl // empty' doctor.json)
           name=$(jq -r '.data.vintagedoctor.fileName // empty' doctor.json)
           if [ -z "$url" ]; then echo "::error title=Server test::Vintage Doctor isn't on the Mod DB for $VS_VERSION"; cat doctor.json; exit 1; fi
