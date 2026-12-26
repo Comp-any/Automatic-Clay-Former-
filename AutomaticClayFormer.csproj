@@ -54,7 +54,7 @@
       <ModZip>$(MSBuildProjectDirectory)/release/$(ModId)_$(Version).zip</ModZip>
     </PropertyGroup>
     <ItemGroup>
-      <ModRootFiles Include="$(TargetPath);$(MSBuildProjectDirectory)/modinfo.json;$(MSBuildProjectDirectory)/modicon.png" />
+      <ModRootFiles Include="$(TargetPath);$(MSBuildProjectDirectory)/modinfo.json;$(MSBuildProjectDirectory)/modicon.png;$(MSBuildProjectDirectory)/moddb.json" />
       <ModAssetFiles Include="$(MSBuildProjectDirectory)/assets/**/*.*" />
     </ItemGroup>
     <RemoveDir Directories="$(ModStageDir)" />
