@@ -122,7 +122,7 @@
 	"doctor-why-cooldown": "It's tried again in {0} s",
 	"doctor-why-cooldown-why": "Automatic forming waits a little when the server kept refusing changes to a form, and just after finishing one.",
 	"doctor-why-paused": "Automatic forming is paused for {0} s (out of clay, or after an error)",
-	"doctor-why-tool": "On a server without the mod it can't change your clay tool, and this shape can't be finished with the one selected",
+	"doctor-why-tool": "This shape can't be finished with the clay tool you have selected",
 	"doctor-why-no-plan": "Automatic Clay Former doesn't know the next click for this form",
 	"doctor-why-no-plan-advice": "Please report it, with what you're making ({0}). Finish it by hand meanwhile.",
 	"doctor-why-all-good": "Everything checks out, so it should be forming. If it still isn't, the server may be refusing the changes: what happened this session is below, when anything did.",

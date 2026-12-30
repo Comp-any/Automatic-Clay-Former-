@@ -1,6 +1,9 @@
 **Automatic Clay Former 2.4.2** for Vintage Story 1.22. Place clay, pick a recipe, hold clay of the same type, and the form shapes itself.
 
-**Fixed:** a line on the Vintage Doctor page "Automatic Clay Former isn't shaping my clay" had a cross symbol in its text that the game's font may not have, so it could show as an empty box (or as [x]). It now says "Sort out the problems above and it starts by itself."
+**Fixed in the Vintage Doctor pages:**
+- A line on the page "Automatic Clay Former isn't shaping my clay" had a cross symbol in its text that the game's font may not have, so it could show as an empty box (or as [x]). It now says "Sort out the problems above and it starts by itself."
+- That line, and the closing note on the server's page, were drawn inside the card above them in the doctor's window, as if they were part of it. They now stand on their own below the cards.
+- The card about the clay tool on servers without the mod no longer says the same thing twice.
 
 **Install:** put the zip in your `Mods` folder. In multiplayer the server should have it too, so automatic forming takes clay like forming by hand.
 

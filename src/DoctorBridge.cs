@@ -345,7 +345,7 @@ namespace AutomaticClayFormer
         {
             page.Line(T(lang, "doctor-page-server-heading"), 1, 0);
             foreach (Finding f in ServerFindings(lang, compact, true)) page.Card(f);
-            page.Line(T(lang, "doctor-page-server-note"), 3, 0);
+            page.Line(T(lang, "doctor-page-server-note"), 0, 0);   // not a note (3): the doctor puts a note after a card into that card
         }
 
         // ---- the recipe check
@@ -696,7 +696,8 @@ namespace AutomaticClayFormer
                 }
             }
 
-            page.Line(T(lang, allGood ? "doctor-why-all-good" : "doctor-why-fix-above"), allGood ? (byte)2 : (byte)3, 0);
+            // Plain text, not a note (3): the doctor puts a note after a card into that card, where it would read as part of it
+            page.Line(T(lang, allGood ? "doctor-why-all-good" : "doctor-why-fix-above"), allGood ? (byte)2 : (byte)0, 0);
             Recent(page, lang, former);
         }
 
