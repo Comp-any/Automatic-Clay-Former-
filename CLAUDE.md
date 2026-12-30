@@ -48,7 +48,8 @@ needs no `sleep`.
 
 GitHub Actions (`.github/workflows/build.yml`) builds every push against the official Vintage Story server
 files, checks the texts (`tools/check_lang.py`: every text the code or `vintagedoctor.json` uses is in `en.json` with the
-right number of `{n}`) and what gets published (`tools/check_release.py`: only modinfo.json keys the game knows,
+right number of `{n}`, no character the game's font can't draw (`tools/game-font-chars.txt`, a copy of Base's; `// font-ok: why`
+on a line lets it be, as for the card marks Vintage Doctor reads and draws itself), no `<word>` the game would take for a tag) and what gets published (`tools/check_release.py`: only modinfo.json keys the game knows,
 demonic69 first, the release notes' version, and with `--zip` the zip's name and contents; the csproj reads the version
 from modinfo.json), runs `tests/PlannerTests`, then runs a real server with the mod and Vintage Doctor (downloaded
 `.github/scripts/get-doctor.sh`) and drives `/doctor ...` from its console (2.4.0+). Everything is pushed to the branch

@@ -126,7 +126,7 @@
 	"doctor-why-no-plan": "Automatic Clay Former doesn't know the next click for this form",
 	"doctor-why-no-plan-advice": "Please report it, with what you're making ({0}). Finish it by hand meanwhile.",
 	"doctor-why-all-good": "Everything checks out, so it should be forming. If it still isn't, the server may be refusing the changes: what happened this session is below, when anything did.",
-	"doctor-why-fix-above": "Sort out the ✖ lines above and it starts by itself.",
+	"doctor-why-fix-above": "Sort out the problems above and it starts by itself.",
 
 	"doctor-known-config-title": "Automatic Clay Former couldn't read your settings file, so it's using its defaults",
 	"doctor-known-config-why": "ModConfig/AutomaticClayFormer.json isn't valid JSON (often a missing comma or quote after editing it by hand). The file is left as it is, so nothing you wrote is lost.",

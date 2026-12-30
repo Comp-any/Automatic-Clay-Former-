@@ -1,6 +1,12 @@
 #!/usr/bin/env python3
-"""Checks that every text the code uses is in assets/automaticclayformer/lang/en.json, with as many {n} places as the
-code passes values. Run from the repository root; exits 1 on a problem. The build runs it first."""
+"""Checks the mod's texts. Run from the repository root; exits 1 on a problem. The build runs it first.
+
+- every text the code uses is in assets/automaticclayformer/lang/en.json, with as many {n} places as the code passes values;
+- no text, and no string in the code, has a character the game's fonts can't draw: the game has no second font to fall
+  back on, so it would be an empty box (tools/game-font-chars.txt, from Comp-any/Base; a line of code with
+  "font-ok: why" on it is let be, as for the marks Vintage Doctor reads and draws itself);
+- no <word> or lone > in a text or a command's help: the game reads them as formatting tags. Write [word].
+"""
 import json
 import os
 import re
@@ -8,6 +14,23 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PREFIX = "automaticclayformer:"
+TAGS = re.compile(r"</?(?:a|br|strong|i|font|icon|itemstack|hk|code|clear)\b[^>]*>", re.I)
+HELP = (".WithDescription(", ".WithAdditionalInformation(", ".WithExamples(")
+
+
+def drawable():
+    chars = set("\n\t")
+    for line in open(os.path.join(ROOT, "tools", "game-font-chars.txt"), encoding="utf-8").read().splitlines():
+        if line.startswith("#"):
+            continue
+        for word in line.split():
+            first, _, last = word.partition("-")
+            chars.update(chr(c) for c in range(int(first, 16), int(last or first, 16) + 1))
+    return chars
+
+
+def undrawable(text, ok):
+    return " ".join("%s (U+%04X)" % (c, ord(c)) for c in sorted(set(text) - ok))
 
 
 def calls(text, name):
@@ -58,6 +81,13 @@ def needed(value):
 def main():
     lang = json.load(open(os.path.join(ROOT, "assets", "automaticclayformer", "lang", "en.json"), encoding="utf-8"))
     problems, used = [], set()
+    ok = drawable()
+
+    for key, value in lang.items():
+        if undrawable(value, ok):
+            problems.append("en.json: %s has %s, which the game's font may not have: an empty box in the game" % (key, undrawable(value, ok)))
+        if re.search(r"<|>", TAGS.sub("", value)):
+            problems.append("en.json: %s has < or > that isn't a formatting tag: the game reads it as one (write [word])" % key)
 
     for folder, _, files in os.walk(os.path.join(ROOT, "src")):
         for f in files:
@@ -68,7 +98,12 @@ def main():
             text = open(path, encoding="utf-8").read()
 
             # Every "automaticclayformer:key" written anywhere must exist, except ids that aren't texts (const strings)
-            for line_text in text.splitlines():
+            for number, line_text in enumerate(text.splitlines(), 1):
+                strings = "".join(literals(line_text))
+                if "font-ok:" not in line_text and undrawable(strings, ok):
+                    problems.append("%s:%d: the game's font may not have %s" % (rel, number, undrawable(strings, ok)))
+                if any(h in line_text for h in HELP) and re.search(r"[<>]", strings):
+                    problems.append("%s:%d: < or > in a command's help text (write [id])" % (rel, number))
                 if "const string" in line_text:
                     continue
                 for key in re.findall(r'"' + re.escape(PREFIX) + r'([a-z0-9-]+)"', line_text):

@@ -833,7 +833,7 @@ namespace AutomaticClayFormer
 
             public void Detail(string text) => Line(text, 3, 1);
 
-            public void Advice(string text) => Line("→ " + text, 0, 1);
+            public void Advice(string text) => Line("→ " + text, 0, 1);   // font-ok: the doctor reads this mark and draws its own arrow
 
             public void Button(string buttons) => Line(buttons, 0, 1);
 
@@ -848,9 +848,9 @@ namespace AutomaticClayFormer
             {
                 switch (level)
                 {
-                    case "ok": return "✓";
-                    case "warning": return "⚠";
-                    case "problem": return "✖";
+                    case "ok": return "✓";              // font-ok: card marks are read by the doctor, never drawn as text (its docs/api.md, style 5)
+                    case "warning": return "⚠";         // font-ok: as above
+                    case "problem": return "✖";         // font-ok: as above
                     default: return "•";
                 }
             }
