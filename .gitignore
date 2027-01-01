@@ -4,3 +4,11 @@ release/
 *.user
 .vs/
 .idea/
+vs
+vsdata*/
+ci/
+out/
+out-beside/
+build-out/
+server-commands-*.txt
+__pycache__/

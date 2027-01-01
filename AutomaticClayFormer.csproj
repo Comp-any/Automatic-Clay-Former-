@@ -20,8 +20,9 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Compile Remove="tests/**" />
-    <None Remove="tests/**" />
+    <!-- the tests and the harness that runs them are mods of their own, and the rest is what a build leaves behind -->
+    <Compile Remove="tests/**;tools/**;vs/**;out-beside/**;build-out/**" />
+    <None Remove="tests/**;tools/**;vs/**;out-beside/**;build-out/**" />
   </ItemGroup>
 
   <ItemGroup>

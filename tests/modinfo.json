@@ -1,0 +1,11 @@
+{
+  "type": "code",
+  "modid": "automaticclayformertests",
+  "name": "Automatic Clay Former Tests",
+  "version": "1.0.0",
+  "authors": ["demonic69"],
+  "description": "The self tests of Automatic Clay Former. Never released.",
+  "side": "Server",
+  "requiredOnClient": false,
+  "dependencies": { "game": "", "automaticclayformer": "", "testharness": "" }
+}
