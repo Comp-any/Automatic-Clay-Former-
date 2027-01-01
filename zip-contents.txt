@@ -1,0 +1,6 @@
+AutomaticClayFormer.dll
+assets/automaticclayformer/config/vintagedoctor.json
+assets/automaticclayformer/lang/en.json
+moddb.json
+modicon.png
+modinfo.json

@@ -1,0 +1,591 @@
+1.1.2027 18:09:50 [Notification] Server logger started.
+1.1.2027 18:09:50 [Notification] Game Version: v1.22.8 (Stable)
+1.1.2027 18:09:51 [Notification] C# Framework: .net 10.0.16
+1.1.2027 18:09:51 [Notification] Zstd Version: 1.5.7
+1.1.2027 18:09:51 [Notification] Operating System: Linux (Ubuntu 26.04.1 LTS) [Kernel 7.0.0.1024]
+1.1.2027 18:09:51 [Notification] CPU Cores: 4
+1.1.2027 18:09:51 [Notification] CPU: AMD EPYC 7763 64-Core Processor
+1.1.2027 18:09:51 [Notification] Available RAM: 15983 MB
+1.1.2027 18:09:51 [Event] It begins...
+1.1.2027 18:09:51 [Event] Launching server...
+1.1.2027 18:09:51 [Event] It senses...
+1.1.2027 18:09:51 [Event] Server v1.22.8, network v1.22.6, api v1.22.0
+1.1.2027 18:09:51 [Notification] Entering runphase Initialization
+1.1.2027 18:09:51 [Event] Loading configuration...
+1.1.2027 18:09:51 [Notification] Entering runphase Configuration
+1.1.2027 18:09:51 [Notification] Loading savegame
+1.1.2027 18:09:51 [Notification] Loaded existing save game data. Playstyle: surviveandbuild, Playstyle Lang code: surviveandbuild-bands, WorldType: standard
+1.1.2027 18:09:51 [Notification] Savegame ~/work/Automatic-Clay-Former-/Automatic-Clay-Former-/vsdata/Saves/default.vcdbs loaded
+1.1.2027 18:09:51 [Notification] World size = 1024000 256 1024000
+1.1.2027 18:09:51 [Notification] Start discovering assets
+1.1.2027 18:09:51 [Notification] Found 2 base assets in category blocktypes
+1.1.2027 18:09:51 [Notification] Found 0 base assets in category itemtypes
+1.1.2027 18:09:51 [Notification] Found 35 base assets in category lang
+1.1.2027 18:09:51 [Notification] Found 0 base assets in category patches
+1.1.2027 18:09:51 [Notification] Found 24 base assets in category config
+1.1.2027 18:09:51 [Notification] Found 0 base assets in category worldproperties
+1.1.2027 18:09:51 [Notification] Found 1 base assets in category sounds
+1.1.2027 18:09:51 [Notification] Found 230 base assets in category shapes
+1.1.2027 18:09:51 [Notification] Found 21 base assets in category textures
+1.1.2027 18:09:51 [Notification] Found 0 base assets in category recipes
+1.1.2027 18:09:51 [Notification] Found 0 base assets in category worldgen
+1.1.2027 18:09:51 [Notification] Found 3 base assets in category entities
+1.1.2027 18:09:51 [Notification] Found 316 base assets in total
+1.1.2027 18:09:51 [Event] Building assets...
+1.1.2027 18:09:51 [Notification] Entering runphase LoadAssets
+1.1.2027 18:09:51 [Notification] Will search the following paths for mods:
+1.1.2027 18:09:51 [Notification]     ~/vsgame/Mods
+1.1.2027 18:09:51 [Notification]     ~/work/Automatic-Clay-Former-/Automatic-Clay-Former-/vsdata/Mods
+1.1.2027 18:09:51 [Notification] Found 7 mods (0 disabled)
+1.1.2027 18:09:51 [Notification] Mods, sorted by dependency: game, automaticclayformer, testharness, vintagedoctor, creative, survival, automaticclayformertests
+1.1.2027 18:09:51 [Notification] Instantiated 152 mod systems from 7 enabled mods
+1.1.2027 18:09:51 [Notification] External Origins in load order: modorigin@~/vsgame/assets/creative/, modorigin@~/vsgame/assets/survival/, mod@automaticclayformer_2.4.2.zip, mod@vintagedoctor_1.24.1.zip, mod@tests.zip
+1.1.2027 18:09:51 [Notification] Found 541 external assets in category blocktypes
+1.1.2027 18:09:51 [Notification] Found 315 external assets in category itemtypes
+1.1.2027 18:09:51 [Notification] Found 2 external assets in category lang
+1.1.2027 18:09:51 [Notification] Found 10 external assets in category patches
+1.1.2027 18:09:51 [Notification] Found 133 external assets in category config
+1.1.2027 18:09:51 [Notification] Found 25 external assets in category worldproperties
+1.1.2027 18:09:51 [Notification] Found 1 external assets in category sounds
+1.1.2027 18:09:51 [Notification] Found 6123 external assets in category shapes
+1.1.2027 18:09:51 [Notification] Found 25 external assets in category textures
+1.1.2027 18:09:51 [Notification] Found 419 external assets in category recipes
+1.1.2027 18:09:51 [Notification] Found 1455 external assets in category worldgen
+1.1.2027 18:09:51 [Notification] Found 74 external assets in category entities
+1.1.2027 18:09:51 [Notification] Found 0 external assets in category compatibility
+1.1.2027 18:09:52 [Notification] Reloaded lang file with mod assets
+1.1.2027 18:09:52 [Notification] Compatibility lib: 0 assets added, 0 assets replaced.
+1.1.2027 18:09:52 [Notification] JsonPatch Loader: 14 patches total, successfully applied 14 patches, unmet conditions on 23 patches, no errors
+1.1.2027 18:09:52 [Event] It remembers...
+1.1.2027 18:09:54 [Notification] Loaded 4468 unique items
+1.1.2027 18:09:54 [Event] All that came before...
+1.1.2027 18:09:58 [Notification] Loaded 14089 unique blocks
+1.1.2027 18:09:59 [Notification] Loaded 820 unique entitiess
+1.1.2027 18:09:59 [Notification] BlockLoader: Entities, Blocks and Items loaded
+1.1.2027 18:09:59 [Notification] Remapper: No applicable remappings found for this save game, all seems good for now
+1.1.2027 18:09:59 [Event] Remapping blocks and items...
+1.1.2027 18:09:59 [Event] 15 cooking recipes loaded
+1.1.2027 18:09:59 [Event] Taste and smell...
+1.1.2027 18:09:59 [Event] 9 metal alloys loaded
+1.1.2027 18:09:59 [Event] Glimmers in the soil...
+1.1.2027 18:10:00 [Event] 1152 grid recipes loaded from 268 files
+1.1.2027 18:10:00 [Event] Grand inventions...
+1.1.2027 18:10:01 [Event] 44 smithing recipes loaded from 43 files
+1.1.2027 18:10:01 [Event] Burning sparks...
+1.1.2027 18:10:01 [Event] 31 clay forming recipes loaded from 31 files
+1.1.2027 18:10:01 [Event] Molded forms...
+1.1.2027 18:10:01 [Event] 12 knapping recipes loaded from 12 files
+1.1.2027 18:10:01 [Event] Simple tools...
+1.1.2027 18:10:01 [Event] 90 barrel recipe recipes loaded from 41 files
+1.1.2027 18:10:01 [Notification] Tags registry was locked.
+1.1.2027 18:10:01 [Notification] Entering runphase AssetsFinalize
+1.1.2027 18:10:01 [Event] Server assets loaded, parsed, registered and finalized
+1.1.2027 18:10:01 [Event] Initialising systems...
+1.1.2027 18:10:01 [Notification] Entering runphase LoadGamePre
+1.1.2027 18:10:01 [Notification] Reloaded 19 weather patterns, 5 wind patterns and 5 weather events
+1.1.2027 18:10:02 [Notification] Started 129 systems on Server:
+1.1.2027 18:10:02 [Notification]     Mod 'VSEssentials.dll' (game):
+1.1.2027 18:10:02 [Notification]         Vintagestory.ServerMods.Core
+1.1.2027 18:10:02 [Notification]         Vintagestory.ServerMods.GenTerra
+1.1.2027 18:10:02 [Notification]         Vintagestory.ServerMods.GenSnowLayer
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.EntityPartitioning
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.ErrorReporter
+1.1.2027 18:10:02 [Notification]         Vintagestory.ServerMods.GenTerraPostProcess
+1.1.2027 18:10:02 [Notification]         Vintagestory.ServerMods.ModCompatiblityUtil
+1.1.2027 18:10:02 [Notification]         Vintagestory.ServerMods.NoObf.ModJsonPatchLoader
+1.1.2027 18:10:02 [Notification]         FluffyClouds.FluffyCloudsModSystem
+1.1.2027 18:10:02 [Notification]         Vintagestory.Systems.ModSystemTfEditFromAttributes
+1.1.2027 18:10:02 [Notification]         Vintagestory.Essentials.PathfindSystem
+1.1.2027 18:10:02 [Notification]         Vintagestory.Essentials.PathFindDebug
+1.1.2027 18:10:02 [Notification]         Vintagestory.Essentials.PathfindingAsync
+1.1.2027 18:10:02 [Notification]         Vintagestory.ServerMods.JsonExport
+1.1.2027 18:10:02 [Notification]         Vintagestory.ServerMods.ModBasicBlocksLoader
+1.1.2027 18:10:02 [Notification]         Vintagestory.ServerMods.GenMaps
+1.1.2027 18:10:02 [Notification]         Vintagestory.ServerMods.GenRockStrataNew
+1.1.2027 18:10:02 [Notification]         Vintagestory.ServerMods.GenHotSprings
+1.1.2027 18:10:02 [Notification]         Vintagestory.ServerMods.GenCreatures
+1.1.2027 18:10:02 [Notification]         Vintagestory.ServerMods.ModSystemWorldGenStructures
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.ModSystemItemRendererOptimizer
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.AiRuntimeConfig
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.ModSystemSyncHarvestableDropsToClient
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.ModSystemEmotes
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.LeafBlockDecay
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.POIRegistry
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.RoomRegistry
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.WeatherSystemCommands
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.WeatherSystemServer
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.SystemRemotePlayerTracking
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.WorldMapManager
+1.1.2027 18:10:02 [Notification]         Vintagestory.ServerMods.GenDeposits
+1.1.2027 18:10:02 [Notification]         Vintagestory.ServerMods.NoObf.ModRegistryObjectTypeLoader
+1.1.2027 18:10:02 [Notification]         Vintagestory.ServerMods.LoadColorMaps
+1.1.2027 18:10:02 [Notification]         Vintagestory.ServerMods.GenCaves
+1.1.2027 18:10:02 [Notification]         Vintagestory.ServerMods.GenStructures
+1.1.2027 18:10:02 [Notification]         Vintagestory.ServerMods.WgenCommands
+1.1.2027 18:10:02 [Notification]         Vintagestory.ServerMods.GenBlockLayers
+1.1.2027 18:10:02 [Notification]         Vintagestory.ServerMods.GenPonds
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.ClothManager
+1.1.2027 18:10:02 [Notification]         Vintagestory.ServerMods.GenStructuresPosPass
+1.1.2027 18:10:02 [Notification]         Vintagestory.ServerMods.GenVegetationAndPatches
+1.1.2027 18:10:02 [Notification]         Vintagestory.ServerMods.GenRivulets
+1.1.2027 18:10:02 [Notification]         Vintagestory.ServerMods.GenLightSurvival
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.CollectibleBuffDebug
+1.1.2027 18:10:02 [Notification]     Mod 'VSSurvivalMod.dll' (survival):
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.ModSystemControlPoints
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.SurvivalCoreSystem
+1.1.2027 18:10:02 [Notification]         Vintagestory.Systems.StoryLockableDoor
+1.1.2027 18:10:02 [Notification]         Vintagestory.Client.NoObf.StoryGenFailedSystem
+1.1.2027 18:10:02 [Notification]         Vintagestory.ServerMods.UpgradeTasks
+1.1.2027 18:10:02 [Notification]         Vintagestory.ServerMods.ChiselBlockBulkSetMaterial
+1.1.2027 18:10:02 [Notification]         Vintagestory.ServerMods.ModSystemDetailModeSync
+1.1.2027 18:10:02 [Notification]         Vintagestory.ServerMods.NpcControl
+1.1.2027 18:10:02 [Notification]         Vintagestory.ServerMods.ModSystemTiledDungeons
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.ModSystemExplosionAffectedStability
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.MyceliumSystem
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.ModsystemButterflySpawnCondsExtra
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.ModSystemFishInstaFlee
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.ModSystemCatchCreature
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.FishingSupportModSystem
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.ModSystemGliding
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.ModSystemSnowShoveling
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.ModSystemSubTongsDurability
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.ModSystemSwoopDev
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.Timeswitch
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.ClutterBookshelfUtil
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.ScreenshakeToClientModSystem
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.ModSystemResoArchiveCommands
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.StoryStructuresSpawnConditions
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.ModSystemNPCHairStyling
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.ModSystemSkinnableAdditions
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.ModSystemVillagerDebug
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.ModSystemAuction
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.ModSystemBlockReinforcement
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.Core
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.ModSystemBoatingSoundAndRatlineStamina
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.CharacterSystem
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.CustomSpawnConditions
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.VariablesModSystem
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.ModsystemElevator
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.ActivityModSystem
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.ActivityEditorSystem
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.ModSystemFarming
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.ModSystemCommandHandbook
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.ModSystemTutorial
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.HeldItemMouseInputHandler
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.ModSystemCorpseReturnTeleporter
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.ModSystemNightVision
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.TobiasTeleporter
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.ModJournal
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.LiquidItemStackRenderer
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.ModSystemStructureLocator
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.ModLootRandomizer
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.ModSystemEntityOwnership
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.ModSystemRifts
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.ModSystemRiftWeather
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.ModSleeping
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.ModSystemSupportBeamPlacer
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.TeleporterManager
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.ModTemperature
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.SystemTemporalStability
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.TemporalStabilityEffects
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.ModSystemClimateSpecificTraderTypes
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.ModSystemWearableStats
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.ModSystemEditableBook
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.Mechanics.ModSystemWindTurbulence
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.Mechanics.MechanicalPowerMod
+1.1.2027 18:10:02 [Notification]         Vintagestory.ServerMods.GenDungeons
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.GenStoryStructures
+1.1.2027 18:10:02 [Notification]         Vintagestory.ServerMods.WgenCommandsExt
+1.1.2027 18:10:02 [Notification]         Vintagestory.ServerMods.GenDevastationLayer
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.RecipeRegistrySystem
+1.1.2027 18:10:02 [Notification]         Vintagestory.ServerMods.RecipeLoader
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.ModSystemFishDepletion
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.ModSystemWormGrunting
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.ModSystemFireFromLightning
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.ModSystemOreMap
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.ModSystemSnowballs
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.HumanoidOutfits
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.ModSystemDevastationEffects
+1.1.2027 18:10:02 [Notification]         Vintagestory.GameContent.DisableRecipeRegisteringSystem
+1.1.2027 18:10:02 [Notification]     Mod 'VSCreativeMod.dll' (creative):
+1.1.2027 18:10:02 [Notification]         Vintagestory.ServerMods.Core
+1.1.2027 18:10:02 [Notification]         Vintagestory.ServerMods.WorldEdit.WorldEdit
+1.1.2027 18:10:02 [Notification]         Vintagestory.ServerMods.GenBlockLayersFlat
+1.1.2027 18:10:02 [Notification]         Vintagestory.ServerMods.GenLightCreative
+1.1.2027 18:10:02 [Notification]     Mod 'vintagedoctor_1.24.1.zip' (vintagedoctor):
+1.1.2027 18:10:02 [Notification]         VintageDoctor.VintageDoctorSystem
+1.1.2027 18:10:02 [Notification]     Mod 'automaticclayformer_2.4.2.zip' (automaticclayformer):
+1.1.2027 18:10:02 [Notification]         AutomaticClayFormer.ClayFormerModSystem
+1.1.2027 18:10:02 [Notification]     Mod 'tests.zip' (automaticclayformertests):
+1.1.2027 18:10:02 [Notification]         AutomaticClayFormer.Tests.ClayFormerTests
+1.1.2027 18:10:02 [Notification]     Mod 'harness.zip' (testharness):
+1.1.2027 18:10:02 [Notification]         TestHarness.Runner
+1.1.2027 18:10:02 [Event] 26 traits loaded from 1 files
+1.1.2027 18:10:02 [Event] 6 classes loaded from 1 files
+1.1.2027 18:10:04 [Notification] Server map set
+1.1.2027 18:10:04 [Event] A world unbroken...
+1.1.2027 18:10:04 [Notification] Entering runphase GameReady
+1.1.2027 18:10:04 [Notification] Entering runphase WorldReady
+1.1.2027 18:10:04 [Event] The center unfolding...
+1.1.2027 18:10:04 [Event] Starting world generators...
+1.1.2027 18:10:08 [Notification] Reloaded 35 tree generators
+1.1.2027 18:10:08 [Event] Loading 7x7x8 spawn chunks...
+1.1.2027 18:10:08 [Event] 0% (49 in queue)
+1.1.2027 18:10:08 [Event] The carved mountains...
+1.1.2027 18:10:09 [Event] Begin game ticking...
+1.1.2027 18:10:09 [Event] ... it calls to you
+1.1.2027 18:10:09 [Notification] Entering runphase RunGame
+1.1.2027 18:10:09 [Notification] Successfully loaded 0 waypoints
+1.1.2027 18:10:09 [Notification] Starting server threads
+1.1.2027 18:10:09 [Event] Dedicated Server now running on Port 42420 and all ips!
+1.1.2027 18:10:09 [Event] Return again.
+1.1.2027 18:10:09 [Notification] Please be aware that as of 1.20, servers default configurations have changed - servers no longer register themselves to the public servers list and are invite-only (whitelisted) out of the box. If you desire so, you can enable server advertising with '/serverconfig advertise on' and disable the whitelist mode with '/serverconfig whitelistmode off'
+1.1.2027 18:10:10 [Notification] [Automatic Clay Former] Checked 88 clay forming recipes for Vintage Doctor in 0.8s: 0 can't be finished automatically; the longest, game:clayoven-north, takes 266 clicks.
+1.1.2027 18:10:14 [Notification] [vintagedoctor] Check-up after start-up: nothing wrong (17 ms to read the logs and folders).
+1.1.2027 18:10:15 [Notification] Handling Console Command /clayformer status
+1.1.2027 18:10:15 [Notification] Command /clayformer, unrecognised subcommand: status
+1.1.2027 18:10:19 [Warning] Server overloaded. A tick took 605ms to complete.
+1.1.2027 18:10:19 [Notification] Handling Console Command /selftest 
+1.1.2027 18:10:19 [Notification] [Automatic Clay Former] SELFTEST note: world seed 1798639482
+1.1.2027 18:10:19 [Notification] [Automatic Clay Former] SELFTEST note: 88 clay forming recipes are loaded, and worked beside them: switched off: game:recipes/clayforming/bullets.json, 379 voxels
+1.1.2027 18:10:19 [Notification] [Automatic Clay Former] SELFTEST note: planner: every recipe with any tool: 89 of 89 finished. Clicks: 6411 together, avg 72.0, max 266. Tool switches: 390. Clay: 89 matched the estimate, 0 used less, 0 used more. 390 ms
+1.1.2027 18:10:20 [Notification] [Automatic Clay Former] SELFTEST note: planner: every recipe with only the 1x1 tool: 89 of 89 finished. Clicks: 26743 together, avg 300.5, max 1684. Tool switches: 0. Clay: 89 matched the estimate, 0 used less, 0 used more. 1055 ms
+1.1.2027 18:10:22 [Notification] [Automatic Clay Former] SELFTEST note: planner: each of 500 random shapes with any tool: 500 of 500 finished. Clicks: 40287 together, avg 80.6, max 226. Tool switches: 4034. Clay: 479 matched the estimate, 21 used less, 0 used more. 1827 ms
+1.1.2027 18:10:22 [Notification] Self test started: quick checks done, 7 live set-ups finish in about 2 seconds (see the log).
+1.1.2027 18:10:22 [Warning] Server overloaded. A tick took 3401ms to complete.
+1.1.2027 18:10:22 [Notification] [Automatic Clay Former] SELFTEST note: recipe check, a recipe with nothing on its bottom layer: click 9 (remove mode 2 at 10,0,7 (fixes 4)) emptied the form, which makes the game delete it
+1.1.2027 18:10:22 [Notification] [Automatic Clay Former] SELFTEST note: recipe check, a recipe with no voxels: the recipe has no voxels at all
+1.1.2027 18:10:22 [Notification] [Automatic Clay Former] SELFTEST note: recipe check, a recipe of 8 by 8 by 8: the recipe's shape isn't 16 by 16 by 16 voxels
+1.1.2027 18:10:23 [Notification] Handling Console Command /clayformer server off
+1.1.2027 18:10:23 [Notification] Automatic clay forming is now off for everyone on this server. (Players on versions before 2.3.0 don't know this switch; it's kept in ModConfig/AutomaticClayFormerServer.json.)
+1.1.2027 18:10:23 [Notification] Handling Console Command /clayformer server on
+1.1.2027 18:10:23 [Notification] Automatic clay forming is allowed again on this server.
+1.1.2027 18:10:23 [Notification] Handling Console Command /clayformer server
+1.1.2027 18:10:23 [Notification] Automatic clay forming is now off for everyone on this server. (Players on versions before 2.3.0 don't know this switch; it's kept in ModConfig/AutomaticClayFormerServer.json.)
+1.1.2027 18:10:23 [Notification] [Automatic Clay Former] SELFTEST note: the server's settings file is broken on purpose
+1.1.2027 18:10:23 [Error] [Automatic Clay Former] Could not read ModConfig/AutomaticClayFormerServer.json, using default settings: Unexpected end when deserializing object. Path 'AllowAutomaticForming', line 1, position 32.
+1.1.2027 18:10:23 [Notification] [Automatic Clay Former] SELFTEST note: the server's settings file is broken on purpose
+1.1.2027 18:10:23 [Error] [Automatic Clay Former] Could not read ModConfig/AutomaticClayFormerServer.json, using default settings: Unexpected end when deserializing object. Path 'AllowAutomaticForming', line 1, position 32.
+1.1.2027 18:10:23 [Notification] Handling Console Command /doctor 
+1.1.2027 18:10:23 [Notification] Nothing is broken. Most worth doing: Automatic Clay Former couldn't read the server's settings file, so automatic forming is allowed (×2). Its card is under Automatic Clay Former 2.4.2.
+
+== The game (Vintage Story 1.22.7) ==
+✓ No crash reports: the game hasn't crashed on this side.
+✓ All 4 mod(s) loaded and started without the game reporting a problem.
+✓ No errors in the log this session.
+✓ 4 mod file(s) in 2 folder(s), nothing wrong with them.
+  Every file in 4 zip(s) was read to the end.
+✓ 4 config file(s) read without a problem.
+✓ The server keeps up: a tick every 50.6 ms (20 a second).
+  Last minute: average 50.6 ms, 95% under 34 ms, worst 3400 ms (271 ticks).
+  The game itself logged 2 tick(s) over half a second this session (the worst 3401 ms; 2 in the last 10 minutes).
+  Measure where the time goes (20 seconds) (/doctor fix doctor:profile 20)
+✓ 0 creatures and things loaded (0 items on the ground), 8 chunks, 0 player(s).
+  8 chunks loaded for 0 player(s).
+✓ Memory: the game holds 1.1 GB of the 15.6 GB it can use.
+  703.5 MB in the game's own objects; 14 full clean-ups so far; 4 processor threads.
+✓ Network: sending 0 B/s and receiving 0 B/s on average over the last 10 s, 0 player(s) online.
+  Since the server started: sent 1 KB, received 1 KB. Busiest second of the last minute: sent 0 B/s, received 0 B/s.
+  The network page (/doctor network)
+✓ Nothing found that mods leave running or let pile up.
+✓ Nothing suspicious in what the 4 mod(s) are able to do.
+✓ 85.2 GB free where the world is saved.
+  The save file is 10.4 MB.
+✓ Nothing in this world comes from a mod that isn't installed.
+✓ Time runs at the normal pace.
+✓ Nobody is online whose backpack could be looked at for bag slots their game doesn't know of.
+✓ No player is stranded in a dimension whose mod is gone.
+✓ No recipe for the anvil, the barrel, clay forming, knapping, cooking or alloying is marked as off while the game still uses it (828 looked at).
+✓ Drops, trades and loot: the 17105 things named are all in the game.
+✓ No world setting is in a state the game only half keeps to (hidden coordinates, recipes for one class, fire spread).
+✓ No mod keeps a dimension of its own.
+✓ Nothing wrong found with how new land is made (0 group(s) of structures from mods, 0 structure file(s) of theirs).
+✓ Every block and item that needs code has it.
+✓ No mod tries to change a file that isn't there.
+✓ Every mod that has block and item files has them in the game.
+✓ No mod brings its own copy of a library the game or another mod already has.
+✓ No two mods replace the same file, and none replaces the game's own.
+✓ No recipe from a mod has the same ingredients as another recipe that makes something else (12995 crafting recipes looked at).
+✓ 0 JSON patches in 0 files, no two mods replacing the same thing.
+✓ Every mod's blocks and items have names.
+✓ Sounds: the 0 sound name(s) the mods' blocks, items and creatures use all lead to a file, and the 0 sound file(s) the mods bring are all of the kind the game plays.
+✓ No formatting tags out of place: no errors about them in the log, and none in the mods' texts.
+✓ Mods' translations have the same places for values as their English texts.
+✓ No creatures piling up (0 loaded).
+  Something that only ever grows shows after a while: 0 of 30 minutes watched so far.
+✓ No listeners piling up (15 of mods' in use).
+  Something that only ever grows shows after a while: 0 of 30 minutes watched so far.
+✓ What the game and the mods keep in the save is small: 27 thing(s), 641 KB in all.
+✓ The marks on the map all belong to somebody (0).
+✓ No mod seems to clear its data before the last save (1 listen for it).
+✓ No mod's saved classes have fields that don't start at zero.
+• 1 mod(s) change the game's code in 1 place(s)
+  Automatic Clay Former (1)
+  Mods patch the game's own code where it offers no other way in. It is normal, but it is also what breaks first when the game updates, and two mods patching the same place can get in each other's way.
+  All code patches (/doctor patches)
+✓ No two mods change the same place in the game's code.
+• This is the first session the doctor has seen here, so there is nothing to compare with yet.
+  From now on it notes the mods and their versions at every start, and shows here what changed.
+Pick what matches; each opens a page that looks into just that.
+The game crashed (/doctor crash)
+The game is slow or stutters (/doctor perf)
+The connection is slow or uses a lot of data (/doctor network)
+The game gets slower the longer it runs: what mods leave behind and keep (/doctor leaks)
+Is a mod safe? What mods' code is able to do (/doctor safety)
+A mod isn't working (/doctor mods)
+Something broke after I added or updated mods (/doctor changes)
+An item looks or acts wrong (hold it first) (/doctor item hand)
+The block I'm looking at looks or acts wrong (/doctor block)
+I can't craft something (/doctor craft hand)
+Show me what happened while the game started (/doctor startup)
+Show me every error and warning (/doctor log)
+Log deep scan: what else did mods say went wrong? (/doctor deepscan)
+Is a sound missing or wrong? (/doctor sounds)
+Check my Mods folder and config files (/doctor files)
+Are any mods getting in each other's way? (/doctor clashes)
+Which mods change the game's code? (/doctor patches)
+Is my world all right? (/doctor world)
+Put together a report to post (/doctor bugreport)
+For mod authors: what mods told the doctor (/doctor api)
+
+== Automatic Clay Former 2.4.2 ==
+⚠ Automatic Clay Former couldn't read the server's settings file, so automatic forming is allowed (×2)
+  [Automatic Clay Former] Could not read ModConfig/AutomaticClayFormerServer.json, using default settings: Unexpected end when deserializing object. Path 'AllowAutomaticForming', line 1, position 32.
+  ModConfig/AutomaticClayFormerServer.json isn't valid JSON, so the server uses the default (automatic forming allowed) until it's fixed.
+  → Fix the file, or start it afresh: the mod writes a new one with the default settings at the next start.
+  Start the settings file afresh (/doctor fix automaticclayformer:server-config-unreadable/fix)
+• Automatic Clay Former changes the game's code in 1 place(s), none of them changed by another mod
+  BlockEntityClayForm.OnUseOver: runs before it
+  Mods patch the game's own code where it offers no other way in. It is normal, but it is also what breaks first when the game updates, and two mods patching the same place can get in each other's way.
+✓ Automatic forming takes clay like forming by hand
+✓ Players may form clay automatically on this server
+✓ All 88 clay forming recipes can be finished by automatic forming
+  71.5 clicks on average; the longest is Clay oven, with 266 clicks. Checked in 0.8 s.
+Automatic Clay Former isn't shaping my clay (/doctor clayformer)
+Everything about Automatic Clay Former (/doctor mod automaticclayformer)
+
+== The other mods ==
+✓ 3 mod(s) have nothing against them
+  Automatic Clay Former Tests, Test Harness, Vintage Doctor
+Every mod at a glance (/doctor mods)
+Every page is a command: /doctor crash, perf, mods, mod [mod id], log [mod id], startup, files, patches, changes, world, item [code], craft [code], bugreport [mod id], api. A fix: /doctor fix [id] [argument].
+Saved to ModData/vintagedoctor/last-report-server.txt
+1.1.2027 18:10:23 [Notification] Handling Console Command /doctor clayformer
+1.1.2027 18:10:23 [Notification] == Automatic Clay Former on this server ==
+✓ Automatic forming takes clay like forming by hand
+✓ Players may form clay automatically on this server
+✓ All 88 clay forming recipes can be finished by automatic forming
+  71.5 clicks on average; the longest is Clay oven, with 266 clicks. Checked in 0.8 s.
+Why a clay form near you isn't being shaped is worked out by your own game, when it has Automatic Clay Former and Vintage Doctor.
+Saved to ModData/vintagedoctor/last-report-server.txt
+1.1.2027 18:10:23 [Notification] Handling Console Command /doctor mod automaticclayformer
+1.1.2027 18:10:23 [Notification] == Automatic Clay Former ==
+• Automatic Clay Former 2.4.2, by demonic69, prescko, rekimchuk13
+  Mod id automaticclayformer; Code mod; runs on: Universal; file automaticclayformer_2.4.2.zip
+  Hold clay near a clay form with a recipe selected and it shapes itself. Uses clay exactly like forming by hand. Range and speed are configurable with /clayformer (/clayformer help lists the commands)
+  Its website (https://github.com/Comp-any/Automatic-Clay-Former-) Find Automatic Clay Former on the Mod DB (https://mods.vintagestory.at/list/mod?text=Automatic%20Clay%20Former)
+✓ Everything it needs is there (1).
+  The game: wants 1.22.0 or newer, this is 1.22.7
+Needed by: Automatic Clay Former Tests
+✓ Its config file(s) read fine: AutomaticClayFormerServer.json
+  If the mod acts oddly after an update, an old config is a common reason: starting it afresh puts every setting back to the mod's defaults (the old file is kept in the doctor's backups).
+  Start AutomaticClayFormerServer.json afresh (the old one is kept) (/doctor fix doctor:reset-config AutomaticClayFormerServer.json)
+• It changes the game's code in 1 place(s), 0 of them shared with other mods
+  BlockEntityClayForm.OnUseOver: runs before it
+  Mods patch the game's own code where it offers no other way in. It is normal, but it is also what breaks first when the game updates, and two mods patching the same place can get in each other's way.
+• Nothing out of the ordinary in what Automatic Clay Former is able to do
+  Read from the mod's files, without running them. These are things its code can do, not things it did wrong: many good mods open a web page or start a program.
+
+== Checks from your mods ==
+✓ Automatic Clay Former: Automatic forming takes clay like forming by hand
+✓ Automatic Clay Former: Players may form clay automatically on this server
+✓ Automatic Clay Former: All 88 clay forming recipes can be finished by automatic forming
+  71.5 clicks on average; the longest is Clay oven, with 266 clicks. Checked in 0.8 s.
+
+== Errors and warnings from Automatic Clay Former ==
+⚠ Automatic Clay Former: Automatic Clay Former couldn't read the server's settings file, so automatic forming is allowed (×2)
+  [Automatic Clay Former] Could not read ModConfig/AutomaticClayFormerServer.json, using default settings: Unexpected end when deserializing object. Path 'AllowAutomaticForming', line 1, position 32.
+  ModConfig/AutomaticClayFormerServer.json isn't valid JSON, so the server uses the default (automatic forming allowed) until it's fixed.
+  → Fix the file, or start it afresh: the mod writes a new one with the default settings at the next start.
+  Start the settings file afresh (/doctor fix automaticclayformer:server-config-unreadable/fix)
+✓ Nothing from Automatic Clay Former in the log this session.
+
+== Next ==
+Switch Automatic Clay Former off (/doctor fix doctor:disable-mod automaticclayformer) A report about Automatic Clay Former (/doctor bugreport automaticclayformer) What would be lost without Automatic Clay Former? (/doctor without automaticclayformer) Every mod at a glance (/doctor mods) Back to the check-up (/doctor)
+Saved to ModData/vintagedoctor/last-report-server.txt
+1.1.2027 18:10:23 [Notification] Handling Console Command /doctor item game:clayoven-north
+1.1.2027 18:10:23 [Notification] == A block or item ==
+• Clay oven (game:clayoven-north) comes from the game itself
+  A block with the code game:clayoven-north; class BlockClayOven; run by Vintagestory.GameContent.BlockClayOven
+  Behaviours: BlockBehaviorLockable, BlockBehaviorHorizontalOrientable, BlockBehaviorIgniteable, BlockBehaviorReinforcable
+  Keeps its own data and does things over time as: Oven
+✓ The log has no error or warning that mentions it.
+
+== What your mods say about it ==
+✓ Automatic Clay Former: Automatic Clay Former can make this: about 266 clicks and 68 clay
+  Automatic Clay Former's page (/doctor clayformer)
+
+== Next ==
+Why can't I craft it? (/doctor craft game:clayoven-north) Back to the check-up (/doctor)
+Saved to ModData/vintagedoctor/last-report-server.txt
+1.1.2027 18:10:23 [Notification] Handling Console Command /doctor api
+1.1.2027 18:10:23 [Notification] == For mod authors ==
+Other mods can hand the doctor their own checks, fixes, pages and explanations for log messages. This page shows what has been handed over on this side.
+• 0 check(s), 2 fix(es) and 1 page(s) from other mods; 90 log message(s) the doctor can explain.
+    Fix from Automatic Clay Former: automaticclayformer:config-unreadable/fix
+    Fix from Automatic Clay Former: automaticclayformer:server-config-unreadable/fix
+    Page from Automatic Clay Former: /doctor clayformer
+• 2 vintagedoctor.json file(s) read
+  automaticclayformer:config/vintagedoctor.json
+  vintagedoctor:config/vintagedoctor.json
+• 2 declared clash(es) between mods.
+• 0 dimension(s) that mods have said are theirs.
+  A mod that keeps a dimension of its own says so with ClaimDimension, or with a public int[] DimensionsInUse on its ModSystem (no reference to the doctor needed).
+Three ways in: a few lines of C#, the event bus (no reference to the doctor needed), or a JSON file in your mod's assets (no code at all).
+How to hand the doctor your own checks (https://github.com/Comp-any/Vintage-Doctor/blob/main/docs/api.md)
+Saved to ModData/vintagedoctor/last-report-server.txt
+1.1.2027 18:10:23 [Notification] Handling Console Command /clayformer server off
+1.1.2027 18:10:23 [Notification] Automatic clay forming is now off for everyone on this server. (Players on versions before 2.3.0 don't know this switch; it's kept in ModConfig/AutomaticClayFormerServer.json.)
+1.1.2027 18:10:23 [Notification] Handling Console Command /doctor clayformer
+1.1.2027 18:10:23 [Notification] == Automatic Clay Former on this server ==
+✓ Automatic forming takes clay like forming by hand
+• Automatic forming is turned off on this server
+  Turned off with /clayformer server off, and kept in ModConfig/AutomaticClayFormerServer.json.
+  Allow automatic forming again (/doctor fix bus:automaticclayformer:server-on)
+✓ All 88 clay forming recipes can be finished by automatic forming
+  71.5 clicks on average; the longest is Clay oven, with 266 clicks. Checked in 0.8 s.
+Why a clay form near you isn't being shaped is worked out by your own game, when it has Automatic Clay Former and Vintage Doctor.
+Saved to ModData/vintagedoctor/last-report-server.txt
+1.1.2027 18:10:23 [Notification] Handling Console Command /doctor fix bus:automaticclayformer:server-on
+1.1.2027 18:10:23 [Notification] [vintagedoctor] Fix 'bus:automaticclayformer:server-on' () asked for by the console: Automatic clay forming is allowed again on this server.
+1.1.2027 18:10:23 [Notification] Automatic clay forming is allowed again on this server.
+1.1.2027 18:10:23 [Notification] Handling Console Command /doctor clayformer
+1.1.2027 18:10:23 [Notification] == Automatic Clay Former on this server ==
+✓ Automatic forming takes clay like forming by hand
+✓ Players may form clay automatically on this server
+✓ All 88 clay forming recipes can be finished by automatic forming
+  71.5 clicks on average; the longest is Clay oven, with 266 clicks. Checked in 0.8 s.
+Why a clay form near you isn't being shaped is worked out by your own game, when it has Automatic Clay Former and Vintage Doctor.
+Saved to ModData/vintagedoctor/last-report-server.txt
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: planner: the game has clay forming recipes
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: planner: the recipe files are there, to find the switched off ones
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: planner: every recipe finishes with any tool
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: planner: every recipe takes no more clay than the game's estimate + 1 with any tool
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: planner: every recipe finishes with only the 1x1 tool
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: planner: every recipe takes no more clay than the game's estimate + 1 with only the 1x1 tool
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: planner: each of 500 random shapes finishes with any tool
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: planner: each of 500 random shapes takes no more clay than the game's estimate + 1 with any tool
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: mod: runs on the server, its doctor half only beside Vintage Doctor: the mod runs on the server
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: mod: runs on the server, its doctor half only beside Vintage Doctor: its Vintage Doctor half is there exactly when Vintage Doctor is
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: planner: the recipe check tells a floating recipe: the floating recipe has its 16 voxels
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: planner: the recipe check tells a floating recipe: a recipe with nothing on its bottom layer is reported as not finished
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: planner: the recipe check tells a floating recipe: a recipe with nothing on its bottom layer gets an error that says why
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: planner: the recipe check tells an empty recipe: a recipe with no voxels is reported as not finished
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: planner: the recipe check tells an empty recipe: a recipe with no voxels gets an error that says why
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: planner: the recipe check tells a recipe of the wrong size: a recipe of 8 by 8 by 8 is reported as not finished
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: planner: the recipe check tells a recipe of the wrong size: a recipe of 8 by 8 by 8 gets an error that says why
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: server: /clayformer server switches automatic forming off and on for everyone, and keeps it: off: the answer says so
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: server: /clayformer server switches automatic forming off and on for everyone, and keeps it: off: the mod goes by it
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: server: /clayformer server switches automatic forming off and on for everyone, and keeps it: off: it is saved
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: server: /clayformer server switches automatic forming off and on for everyone, and keeps it: off: the next start reads it
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: server: /clayformer server switches automatic forming off and on for everyone, and keeps it: on: the answer says so
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: server: /clayformer server switches automatic forming off and on for everyone, and keeps it: on: the mod goes by it
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: server: /clayformer server switches automatic forming off and on for everyone, and keeps it: on: it is saved
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: server: /clayformer server switches automatic forming off and on for everyone, and keeps it: without a word it changes over
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: server: /clayformer server switches automatic forming off and on for everyone, and keeps it: the switch is as it was
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: server: a broken settings file is left alone, and a missing one written: broken: the default is used, forming is allowed
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: server: a broken settings file is left alone, and a missing one written: broken: the log has the error
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: server: a broken settings file is left alone, and a missing one written: broken: what the admin wrote is still there
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: server: a broken settings file is left alone, and a missing one written: missing: the default is used, forming is allowed
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: server: a broken settings file is left alone, and a missing one written: missing: the file is there again
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: doctor: what Vintage Doctor says about the mod, asked at the console: the server ran the recipe check
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: doctor: what Vintage Doctor says about the mod, asked at the console: the check-up has the clay charging card
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: doctor: what Vintage Doctor says about the mod, asked at the console: the check-up has the server switch card
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: doctor: what Vintage Doctor says about the mod, asked at the console: the recipe check finished every recipe
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: doctor: what Vintage Doctor says about the mod, asked at the console: the doctor explains the mod's broken server settings file (JSON known problem)
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: doctor: what Vintage Doctor says about the mod, asked at the console: the mod's page is listed as a question
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: doctor: what Vintage Doctor says about the mod, asked at the console: the page of its own is built on the server
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: doctor: what Vintage Doctor says about the mod, asked at the console: the doctor sees this version, demonic69 first
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: doctor: what Vintage Doctor says about the mod, asked at the console: the mod's file is named after its version
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: doctor: what Vintage Doctor says about the mod, asked at the console: the item page has the mod's card (game:clayoven-north)
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: doctor: what Vintage Doctor says about the mod, asked at the console: the doctor lists the mod's page for mod authors
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: doctor: what Vintage Doctor says about the mod, asked at the console: the switch is off in the settings file before the fix
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: doctor: what Vintage Doctor says about the mod, asked at the console: the switch turned off shows on the page
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: doctor: what Vintage Doctor says about the mod, asked at the console: the switched-off card offers the fix
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: doctor: what Vintage Doctor says about the mod, asked at the console: the fix over the event bus switches it back on
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: doctor: what Vintage Doctor says about the mod, asked at the console: after the fix the mod allows forming
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: doctor: what Vintage Doctor says about the mod, asked at the console: the fix saved the server's settings
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: doctor: what Vintage Doctor says about the mod, asked at the console: after the fix the page says it is on
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: doctor: what Vintage Doctor says about the mod, asked at the console: it comes to its end
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: server: a broken settings file is left alone, and a missing one written: it comes to its end
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: server: /clayformer server switches automatic forming off and on for everyone, and keeps it: it comes to its end
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: planner: the recipe check tells a recipe of the wrong size: it comes to its end
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: planner: the recipe check tells an empty recipe: it comes to its end
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: planner: the recipe check tells a floating recipe: it comes to its end
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: mod: runs on the server, its doctor half only beside Vintage Doctor: it comes to its end
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST ok: the mod logged no error since the server started, but for the broken settings file
+1.1.2027 18:10:25 [Notification] [Automatic Clay Former] SELFTEST PASS (57/57)
+1.1.2027 18:10:26 [Notification] Handling Console Command /doctor mod automaticclayformer
+1.1.2027 18:10:26 [Notification] == Automatic Clay Former ==
+• Automatic Clay Former 2.4.2, by demonic69, prescko, rekimchuk13
+  Mod id automaticclayformer; Code mod; runs on: Universal; file automaticclayformer_2.4.2.zip
+  Hold clay near a clay form with a recipe selected and it shapes itself. Uses clay exactly like forming by hand. Range and speed are configurable with /clayformer (/clayformer help lists the commands)
+  Its website (https://github.com/Comp-any/Automatic-Clay-Former-) Find Automatic Clay Former on the Mod DB (https://mods.vintagestory.at/list/mod?text=Automatic%20Clay%20Former)
+✓ Everything it needs is there (1).
+  The game: wants 1.22.0 or newer, this is 1.22.7
+Needed by: Automatic Clay Former Tests
+✓ Its config file(s) read fine: AutomaticClayFormerServer.json
+  If the mod acts oddly after an update, an old config is a common reason: starting it afresh puts every setting back to the mod's defaults (the old file is kept in the doctor's backups).
+  Start AutomaticClayFormerServer.json afresh (the old one is kept) (/doctor fix doctor:reset-config AutomaticClayFormerServer.json)
+• It changes the game's code in 1 place(s), 0 of them shared with other mods
+  BlockEntityClayForm.OnUseOver: runs before it
+  Mods patch the game's own code where it offers no other way in. It is normal, but it is also what breaks first when the game updates, and two mods patching the same place can get in each other's way.
+• Nothing out of the ordinary in what Automatic Clay Former is able to do
+  Read from the mod's files, without running them. These are things its code can do, not things it did wrong: many good mods open a web page or start a program.
+
+== Checks from your mods ==
+✓ Automatic Clay Former: Automatic forming takes clay like forming by hand
+✓ Automatic Clay Former: Players may form clay automatically on this server
+✓ Automatic Clay Former: All 88 clay forming recipes can be finished by automatic forming
+  71.5 clicks on average; the longest is Clay oven, with 266 clicks. Checked in 0.8 s.
+
+== Errors and warnings from Automatic Clay Former ==
+⚠ Automatic Clay Former: Automatic Clay Former couldn't read the server's settings file, so automatic forming is allowed (×2)
+  [Automatic Clay Former] Could not read ModConfig/AutomaticClayFormerServer.json, using default settings: Unexpected end when deserializing object. Path 'AllowAutomaticForming', line 1, position 32.
+  ModConfig/AutomaticClayFormerServer.json isn't valid JSON, so the server uses the default (automatic forming allowed) until it's fixed.
+  → Fix the file, or start it afresh: the mod writes a new one with the default settings at the next start.
+  Start the settings file afresh (/doctor fix automaticclayformer:server-config-unreadable/fix)
+✓ Nothing from Automatic Clay Former in the log this session.
+
+== Next ==
+Switch Automatic Clay Former off (/doctor fix doctor:disable-mod automaticclayformer) A report about Automatic Clay Former (/doctor bugreport automaticclayformer) What would be lost without Automatic Clay Former? (/doctor without automaticclayformer) Every mod at a glance (/doctor mods) Back to the check-up (/doctor)
+Saved to ModData/vintagedoctor/last-report-server.txt
+1.1.2027 18:10:34 [Notification] Handling Console Command /stop 
+1.1.2027 18:10:34 [Notification] Message to all in group 0: Console Admin commenced a server shutdown
+1.1.2027 18:10:34 [Event] Console Admin shuts down server.
+1.1.2027 18:10:34 [Notification] Server stop requested, begin shutdown sequence. Stop reason: Shutdown via server command
+1.1.2027 18:10:34 [Notification] Server ticking has been suspended
+1.1.2027 18:10:34 [Notification] Entering runphase Shutdown
+1.1.2027 18:10:34 [Event] Mods and systems notified, now saving everything...
+1.1.2027 18:10:34 [Event] It pauses.
+1.1.2027 18:10:34 [Event] One last gaze...
+1.1.2027 18:10:34 [Event] Saved player world data...
+1.1.2027 18:10:34 [Event] Saved map regions...
+1.1.2027 18:10:34 [Event] Then all goes quiet...
+1.1.2027 18:10:34 [Event] Saved map chunks...
+1.1.2027 18:10:34 [Event] The waters recede...
+1.1.2027 18:10:34 [Event] Saved loaded chunks...
+1.1.2027 18:10:34 [Event] The mountains fade...
+1.1.2027 18:10:34 [Event] The dark settles in.
+1.1.2027 18:10:34 [Event] Saved generating chunks...
+1.1.2027 18:10:34 [Event] Saved savegamedata...2
+1.1.2027 18:10:34 [Event] World saved! Saved 0 chunks, 0 mapchunks, 16 mapregions.
+1.1.2027 18:10:34 [Event] It sighs...
+1.1.2027 18:10:34 [Event] Shutting down 10 server threads... 
+1.1.2027 18:10:34 [Event] Killed console thread
+1.1.2027 18:10:34 [Event] Alone again...
+1.1.2027 18:10:34 [Event] All threads gracefully shut down
+1.1.2027 18:10:34 [Event] Time to rest.
+1.1.2027 18:10:34 [Event] Doing last tick...
+1.1.2027 18:10:34 [Event] Stopped the server!
+1.1.2027 18:10:34 [Notification] Shut down command executed

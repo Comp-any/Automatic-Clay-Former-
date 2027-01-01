@@ -1,0 +1,11 @@
+== Automatic Clay Former 2.4.2 ==
+• Automatic Clay Former changes the game's code in 1 place(s), none of them changed by another mod
+  BlockEntityClayForm.OnUseOver: runs before it
+  Mods patch the game's own code where it offers no other way in. It is normal, but it is also what breaks first when the game updates, and two mods patching the same place can get in each other's way.
+✓ Automatic forming takes clay like forming by hand
+✓ Players may form clay automatically on this server
+✓ All 88 clay forming recipes can be finished by automatic forming
+  71.5 clicks on average; the longest is Clay oven, with 266 clicks. Checked in 0.8 s.
+Automatic Clay Former isn't shaping my clay (/doctor clayformer)
+Everything about Automatic Clay Former (/doctor mod automaticclayformer)
+

@@ -1,0 +1,342 @@
+1.1.2027 18:09:02 [Notification] Server logger started.
+1.1.2027 18:09:02 [Notification] Game Version: v1.22.8 (Stable)
+1.1.2027 18:09:02 [Notification] C# Framework: .net 10.0.16
+1.1.2027 18:09:02 [Notification] Zstd Version: 1.5.7
+1.1.2027 18:09:02 [Notification] Operating System: Linux (Ubuntu 26.04.1 LTS) [Kernel 7.0.0.1024]
+1.1.2027 18:09:02 [Notification] CPU Cores: 4
+1.1.2027 18:09:02 [Notification] CPU: AMD EPYC 7763 64-Core Processor
+1.1.2027 18:09:02 [Notification] Available RAM: 15983 MB
+1.1.2027 18:09:02 [Event] It begins...
+1.1.2027 18:09:02 [Event] Launching server...
+1.1.2027 18:09:02 [Event] It senses...
+1.1.2027 18:09:02 [Event] Server v1.22.8, network v1.22.6, api v1.22.0
+1.1.2027 18:09:02 [Notification] Entering runphase Initialization
+1.1.2027 18:09:02 [Event] Loading configuration...
+1.1.2027 18:09:02 [Notification] Entering runphase Configuration
+1.1.2027 18:09:02 [Notification] serverconfig.json not found, creating new one
+1.1.2027 18:09:03 [Notification] Loading savegame
+1.1.2027 18:09:03 [Notification] Create new save game data. Playstyle: surviveandbuild
+1.1.2027 18:09:03 [Notification] Savegame ~/work/Automatic-Clay-Former-/Automatic-Clay-Former-/vsdata/Saves/default.vcdbs loaded
+1.1.2027 18:09:03 [Notification] World size = 1024000 256 1024000
+1.1.2027 18:09:03 [Notification] Start discovering assets
+1.1.2027 18:09:03 [Notification] Found 2 base assets in category blocktypes
+1.1.2027 18:09:03 [Notification] Found 0 base assets in category itemtypes
+1.1.2027 18:09:03 [Notification] Found 35 base assets in category lang
+1.1.2027 18:09:03 [Notification] Found 0 base assets in category patches
+1.1.2027 18:09:03 [Notification] Found 24 base assets in category config
+1.1.2027 18:09:03 [Notification] Found 0 base assets in category worldproperties
+1.1.2027 18:09:03 [Notification] Found 1 base assets in category sounds
+1.1.2027 18:09:03 [Notification] Found 230 base assets in category shapes
+1.1.2027 18:09:03 [Notification] Found 21 base assets in category textures
+1.1.2027 18:09:03 [Notification] Found 0 base assets in category recipes
+1.1.2027 18:09:03 [Notification] Found 0 base assets in category worldgen
+1.1.2027 18:09:03 [Notification] Found 3 base assets in category entities
+1.1.2027 18:09:03 [Notification] Found 316 base assets in total
+1.1.2027 18:09:03 [Event] Building assets...
+1.1.2027 18:09:03 [Notification] Entering runphase LoadAssets
+1.1.2027 18:09:03 [Notification] Will search the following paths for mods:
+1.1.2027 18:09:03 [Notification]     ~/vsgame/Mods
+1.1.2027 18:09:03 [Notification]     ~/work/Automatic-Clay-Former-/Automatic-Clay-Former-/vsdata/Mods
+1.1.2027 18:09:03 [Notification] Found 6 mods (0 disabled)
+1.1.2027 18:09:03 [Notification] Mods, sorted by dependency: game, automaticclayformer, testharness, creative, survival, automaticclayformertests
+1.1.2027 18:09:03 [Notification] Instantiated 151 mod systems from 6 enabled mods
+1.1.2027 18:09:04 [Notification] External Origins in load order: modorigin@~/vsgame/assets/creative/, modorigin@~/vsgame/assets/survival/, mod@automaticclayformer_2.4.2.zip, mod@tests.zip
+1.1.2027 18:09:04 [Notification] Found 541 external assets in category blocktypes
+1.1.2027 18:09:04 [Notification] Found 315 external assets in category itemtypes
+1.1.2027 18:09:04 [Notification] Found 1 external assets in category lang
+1.1.2027 18:09:04 [Notification] Found 10 external assets in category patches
+1.1.2027 18:09:04 [Notification] Found 132 external assets in category config
+1.1.2027 18:09:04 [Notification] Found 25 external assets in category worldproperties
+1.1.2027 18:09:04 [Notification] Found 1 external assets in category sounds
+1.1.2027 18:09:04 [Notification] Found 6123 external assets in category shapes
+1.1.2027 18:09:04 [Notification] Found 25 external assets in category textures
+1.1.2027 18:09:04 [Notification] Found 419 external assets in category recipes
+1.1.2027 18:09:04 [Notification] Found 1455 external assets in category worldgen
+1.1.2027 18:09:04 [Notification] Found 74 external assets in category entities
+1.1.2027 18:09:04 [Notification] Found 0 external assets in category compatibility
+1.1.2027 18:09:04 [Notification] Reloaded lang file with mod assets
+1.1.2027 18:09:04 [Notification] Compatibility lib: 0 assets added, 0 assets replaced.
+1.1.2027 18:09:04 [Notification] JsonPatch Loader: 14 patches total, successfully applied 14 patches, unmet conditions on 23 patches, no errors
+1.1.2027 18:09:05 [Event] It remembers...
+1.1.2027 18:09:08 [Notification] Loaded 4468 unique items
+1.1.2027 18:09:08 [Event] All that came before...
+1.1.2027 18:09:11 [Notification] Loaded 14089 unique blocks
+1.1.2027 18:09:12 [Notification] Loaded 820 unique entitiess
+1.1.2027 18:09:12 [Notification] BlockLoader: Entities, Blocks and Items loaded
+1.1.2027 18:09:12 [Event] Remapping blocks and items...
+1.1.2027 18:09:12 [Event] 15 cooking recipes loaded
+1.1.2027 18:09:12 [Event] Taste and smell...
+1.1.2027 18:09:12 [Event] 9 metal alloys loaded
+1.1.2027 18:09:12 [Event] Glimmers in the soil...
+1.1.2027 18:09:13 [Event] 1152 grid recipes loaded from 268 files
+1.1.2027 18:09:13 [Event] Grand inventions...
+1.1.2027 18:09:13 [Event] 44 smithing recipes loaded from 43 files
+1.1.2027 18:09:13 [Event] Burning sparks...
+1.1.2027 18:09:13 [Event] 31 clay forming recipes loaded from 31 files
+1.1.2027 18:09:13 [Event] Molded forms...
+1.1.2027 18:09:13 [Event] 12 knapping recipes loaded from 12 files
+1.1.2027 18:09:13 [Event] Simple tools...
+1.1.2027 18:09:13 [Event] 90 barrel recipe recipes loaded from 41 files
+1.1.2027 18:09:13 [Notification] Tags registry was locked.
+1.1.2027 18:09:13 [Notification] Entering runphase AssetsFinalize
+1.1.2027 18:09:13 [Event] Server assets loaded, parsed, registered and finalized
+1.1.2027 18:09:13 [Event] Initialising systems...
+1.1.2027 18:09:13 [Notification] Entering runphase LoadGamePre
+1.1.2027 18:09:14 [Notification] Reloaded 19 weather patterns, 5 wind patterns and 5 weather events
+1.1.2027 18:09:14 [Notification] Started 128 systems on Server:
+1.1.2027 18:09:14 [Notification]     Mod 'VSEssentials.dll' (game):
+1.1.2027 18:09:14 [Notification]         Vintagestory.ServerMods.Core
+1.1.2027 18:09:14 [Notification]         Vintagestory.ServerMods.GenTerra
+1.1.2027 18:09:14 [Notification]         Vintagestory.ServerMods.GenSnowLayer
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.EntityPartitioning
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.ErrorReporter
+1.1.2027 18:09:14 [Notification]         Vintagestory.ServerMods.GenTerraPostProcess
+1.1.2027 18:09:14 [Notification]         Vintagestory.ServerMods.ModCompatiblityUtil
+1.1.2027 18:09:14 [Notification]         Vintagestory.ServerMods.NoObf.ModJsonPatchLoader
+1.1.2027 18:09:14 [Notification]         FluffyClouds.FluffyCloudsModSystem
+1.1.2027 18:09:14 [Notification]         Vintagestory.Systems.ModSystemTfEditFromAttributes
+1.1.2027 18:09:14 [Notification]         Vintagestory.Essentials.PathfindSystem
+1.1.2027 18:09:14 [Notification]         Vintagestory.Essentials.PathFindDebug
+1.1.2027 18:09:14 [Notification]         Vintagestory.Essentials.PathfindingAsync
+1.1.2027 18:09:14 [Notification]         Vintagestory.ServerMods.JsonExport
+1.1.2027 18:09:14 [Notification]         Vintagestory.ServerMods.ModBasicBlocksLoader
+1.1.2027 18:09:14 [Notification]         Vintagestory.ServerMods.GenMaps
+1.1.2027 18:09:14 [Notification]         Vintagestory.ServerMods.GenRockStrataNew
+1.1.2027 18:09:14 [Notification]         Vintagestory.ServerMods.GenHotSprings
+1.1.2027 18:09:14 [Notification]         Vintagestory.ServerMods.GenCreatures
+1.1.2027 18:09:14 [Notification]         Vintagestory.ServerMods.ModSystemWorldGenStructures
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.ModSystemItemRendererOptimizer
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.AiRuntimeConfig
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.ModSystemSyncHarvestableDropsToClient
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.ModSystemEmotes
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.LeafBlockDecay
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.POIRegistry
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.RoomRegistry
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.WeatherSystemCommands
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.WeatherSystemServer
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.SystemRemotePlayerTracking
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.WorldMapManager
+1.1.2027 18:09:14 [Notification]         Vintagestory.ServerMods.GenDeposits
+1.1.2027 18:09:14 [Notification]         Vintagestory.ServerMods.NoObf.ModRegistryObjectTypeLoader
+1.1.2027 18:09:14 [Notification]         Vintagestory.ServerMods.LoadColorMaps
+1.1.2027 18:09:14 [Notification]         Vintagestory.ServerMods.GenCaves
+1.1.2027 18:09:14 [Notification]         Vintagestory.ServerMods.GenStructures
+1.1.2027 18:09:14 [Notification]         Vintagestory.ServerMods.WgenCommands
+1.1.2027 18:09:14 [Notification]         Vintagestory.ServerMods.GenBlockLayers
+1.1.2027 18:09:14 [Notification]         Vintagestory.ServerMods.GenPonds
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.ClothManager
+1.1.2027 18:09:14 [Notification]         Vintagestory.ServerMods.GenStructuresPosPass
+1.1.2027 18:09:14 [Notification]         Vintagestory.ServerMods.GenVegetationAndPatches
+1.1.2027 18:09:14 [Notification]         Vintagestory.ServerMods.GenRivulets
+1.1.2027 18:09:14 [Notification]         Vintagestory.ServerMods.GenLightSurvival
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.CollectibleBuffDebug
+1.1.2027 18:09:14 [Notification]     Mod 'VSSurvivalMod.dll' (survival):
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.ModSystemControlPoints
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.SurvivalCoreSystem
+1.1.2027 18:09:14 [Notification]         Vintagestory.Systems.StoryLockableDoor
+1.1.2027 18:09:14 [Notification]         Vintagestory.Client.NoObf.StoryGenFailedSystem
+1.1.2027 18:09:14 [Notification]         Vintagestory.ServerMods.UpgradeTasks
+1.1.2027 18:09:14 [Notification]         Vintagestory.ServerMods.ChiselBlockBulkSetMaterial
+1.1.2027 18:09:14 [Notification]         Vintagestory.ServerMods.ModSystemDetailModeSync
+1.1.2027 18:09:14 [Notification]         Vintagestory.ServerMods.NpcControl
+1.1.2027 18:09:14 [Notification]         Vintagestory.ServerMods.ModSystemTiledDungeons
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.ModSystemExplosionAffectedStability
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.MyceliumSystem
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.ModsystemButterflySpawnCondsExtra
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.ModSystemFishInstaFlee
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.ModSystemCatchCreature
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.FishingSupportModSystem
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.ModSystemGliding
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.ModSystemSnowShoveling
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.ModSystemSubTongsDurability
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.ModSystemSwoopDev
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.Timeswitch
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.ClutterBookshelfUtil
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.ScreenshakeToClientModSystem
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.ModSystemResoArchiveCommands
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.StoryStructuresSpawnConditions
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.ModSystemNPCHairStyling
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.ModSystemSkinnableAdditions
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.ModSystemVillagerDebug
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.ModSystemAuction
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.ModSystemBlockReinforcement
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.Core
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.ModSystemBoatingSoundAndRatlineStamina
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.CharacterSystem
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.CustomSpawnConditions
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.VariablesModSystem
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.ModsystemElevator
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.ActivityModSystem
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.ActivityEditorSystem
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.ModSystemFarming
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.ModSystemCommandHandbook
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.ModSystemTutorial
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.HeldItemMouseInputHandler
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.ModSystemCorpseReturnTeleporter
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.ModSystemNightVision
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.TobiasTeleporter
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.ModJournal
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.LiquidItemStackRenderer
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.ModSystemStructureLocator
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.ModLootRandomizer
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.ModSystemEntityOwnership
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.ModSystemRifts
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.ModSystemRiftWeather
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.ModSleeping
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.ModSystemSupportBeamPlacer
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.TeleporterManager
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.ModTemperature
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.SystemTemporalStability
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.TemporalStabilityEffects
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.ModSystemClimateSpecificTraderTypes
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.ModSystemWearableStats
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.ModSystemEditableBook
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.Mechanics.ModSystemWindTurbulence
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.Mechanics.MechanicalPowerMod
+1.1.2027 18:09:14 [Notification]         Vintagestory.ServerMods.GenDungeons
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.GenStoryStructures
+1.1.2027 18:09:14 [Notification]         Vintagestory.ServerMods.WgenCommandsExt
+1.1.2027 18:09:14 [Notification]         Vintagestory.ServerMods.GenDevastationLayer
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.RecipeRegistrySystem
+1.1.2027 18:09:14 [Notification]         Vintagestory.ServerMods.RecipeLoader
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.ModSystemFishDepletion
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.ModSystemWormGrunting
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.ModSystemFireFromLightning
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.ModSystemOreMap
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.ModSystemSnowballs
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.HumanoidOutfits
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.ModSystemDevastationEffects
+1.1.2027 18:09:14 [Notification]         Vintagestory.GameContent.DisableRecipeRegisteringSystem
+1.1.2027 18:09:14 [Notification]     Mod 'VSCreativeMod.dll' (creative):
+1.1.2027 18:09:14 [Notification]         Vintagestory.ServerMods.Core
+1.1.2027 18:09:14 [Notification]         Vintagestory.ServerMods.WorldEdit.WorldEdit
+1.1.2027 18:09:14 [Notification]         Vintagestory.ServerMods.GenBlockLayersFlat
+1.1.2027 18:09:14 [Notification]         Vintagestory.ServerMods.GenLightCreative
+1.1.2027 18:09:14 [Notification]     Mod 'automaticclayformer_2.4.2.zip' (automaticclayformer):
+1.1.2027 18:09:14 [Notification]         AutomaticClayFormer.ClayFormerModSystem
+1.1.2027 18:09:14 [Notification]     Mod 'tests.zip' (automaticclayformertests):
+1.1.2027 18:09:14 [Notification]         AutomaticClayFormer.Tests.ClayFormerTests
+1.1.2027 18:09:14 [Notification]     Mod 'harness.zip' (testharness):
+1.1.2027 18:09:14 [Notification]         TestHarness.Runner
+1.1.2027 18:09:14 [Event] 26 traits loaded from 1 files
+1.1.2027 18:09:14 [Event] 6 classes loaded from 1 files
+1.1.2027 18:09:17 [Notification] Server map set
+1.1.2027 18:09:17 [Event] A world unbroken...
+1.1.2027 18:09:17 [Notification] Entering runphase GameReady
+1.1.2027 18:09:17 [Notification] Entering runphase WorldReady
+1.1.2027 18:09:17 [Event] The center unfolding...
+1.1.2027 18:09:17 [Event] Starting world generators...
+1.1.2027 18:09:21 [Notification] Reloaded 35 tree generators
+1.1.2027 18:09:21 [Event] Loading 7x7x8 spawn chunks...
+1.1.2027 18:09:21 [Event] 0% (49 in queue)
+1.1.2027 18:09:21 [Event] The carved mountains...
+1.1.2027 18:09:22 [Notification] Dungeon with 82 schematics generated
+1.1.2027 18:09:24 [Event] 0% (49 in queue)
+1.1.2027 18:09:24 [Event] The rolling hills...
+1.1.2027 18:09:26 [Event] 0% (81 in queue)
+1.1.2027 18:09:26 [Event] The sheer cliffs...
+1.1.2027 18:09:27 [Event] 0% (116 in queue)
+1.1.2027 18:09:27 [Event] The endless plains...
+1.1.2027 18:09:29 [Event] 0% (159 in queue)
+1.1.2027 18:09:29 [Event] The winter snows...
+1.1.2027 18:09:31 [Event] 0% (180 in queue)
+1.1.2027 18:09:31 [Event] And scorching deserts...
+1.1.2027 18:09:31 [Event] Begin game ticking...
+1.1.2027 18:09:31 [Event] ... it calls to you
+1.1.2027 18:09:31 [Notification] Entering runphase RunGame
+1.1.2027 18:09:31 [Notification] Starting server threads
+1.1.2027 18:09:31 [Event] Dedicated Server now running on Port 42420 and all ips!
+1.1.2027 18:09:31 [Event] Return again.
+1.1.2027 18:09:31 [Notification] Please be aware that as of 1.20, servers default configurations have changed - servers no longer register themselves to the public servers list and are invite-only (whitelisted) out of the box. If you desire so, you can enable server advertising with '/serverconfig advertise on' and disable the whitelist mode with '/serverconfig whitelistmode off'
+1.1.2027 18:09:37 [Notification] Handling Console Command /clayformer status
+1.1.2027 18:09:37 [Notification] Command /clayformer, unrecognised subcommand: status
+1.1.2027 18:09:41 [Warning] Server overloaded. A tick took 651ms to complete.
+1.1.2027 18:09:41 [Notification] Handling Console Command /selftest 
+1.1.2027 18:09:41 [Notification] [Automatic Clay Former] SELFTEST note: world seed 1798639482
+1.1.2027 18:09:42 [Notification] [Automatic Clay Former] SELFTEST note: 88 clay forming recipes are loaded, and worked beside them: switched off: game:recipes/clayforming/bullets.json, 379 voxels
+1.1.2027 18:09:42 [Notification] [Automatic Clay Former] SELFTEST note: planner: every recipe with any tool: 89 of 89 finished. Clicks: 6411 together, avg 72.0, max 266. Tool switches: 390. Clay: 89 matched the estimate, 0 used less, 0 used more. 422 ms
+1.1.2027 18:09:43 [Notification] [Automatic Clay Former] SELFTEST note: planner: every recipe with only the 1x1 tool: 89 of 89 finished. Clicks: 26743 together, avg 300.5, max 1684. Tool switches: 0. Clay: 89 matched the estimate, 0 used less, 0 used more. 1048 ms
+1.1.2027 18:09:45 [Notification] [Automatic Clay Former] SELFTEST note: planner: each of 500 random shapes with any tool: 500 of 500 finished. Clicks: 40287 together, avg 80.6, max 226. Tool switches: 4034. Clay: 479 matched the estimate, 21 used less, 0 used more. 1826 ms
+1.1.2027 18:09:45 [Notification] Self test started: quick checks done, 7 live set-ups finish in about 2 seconds (see the log).
+1.1.2027 18:09:45 [Warning] Server overloaded. A tick took 3458ms to complete.
+1.1.2027 18:09:45 [Notification] [Automatic Clay Former] SELFTEST note: recipe check, a recipe with nothing on its bottom layer: click 9 (remove mode 2 at 10,0,7 (fixes 4)) emptied the form, which makes the game delete it
+1.1.2027 18:09:45 [Notification] [Automatic Clay Former] SELFTEST note: recipe check, a recipe with no voxels: the recipe has no voxels at all
+1.1.2027 18:09:46 [Notification] [Automatic Clay Former] SELFTEST note: recipe check, a recipe of 8 by 8 by 8: the recipe's shape isn't 16 by 16 by 16 voxels
+1.1.2027 18:09:46 [Notification] Handling Console Command /clayformer server off
+1.1.2027 18:09:46 [Notification] Automatic clay forming is now off for everyone on this server. (Players on versions before 2.3.0 don't know this switch; it's kept in ModConfig/AutomaticClayFormerServer.json.)
+1.1.2027 18:09:46 [Notification] Handling Console Command /clayformer server on
+1.1.2027 18:09:46 [Notification] Automatic clay forming is allowed again on this server.
+1.1.2027 18:09:46 [Notification] Handling Console Command /clayformer server
+1.1.2027 18:09:46 [Notification] Automatic clay forming is now off for everyone on this server. (Players on versions before 2.3.0 don't know this switch; it's kept in ModConfig/AutomaticClayFormerServer.json.)
+1.1.2027 18:09:46 [Notification] [Automatic Clay Former] SELFTEST note: the server's settings file is broken on purpose
+1.1.2027 18:09:46 [Error] [Automatic Clay Former] Could not read ModConfig/AutomaticClayFormerServer.json, using default settings: Unexpected end when deserializing object. Path 'AllowAutomaticForming', line 1, position 32.
+1.1.2027 18:09:48 [Notification] [Automatic Clay Former] SELFTEST ok: planner: the game has clay forming recipes
+1.1.2027 18:09:48 [Notification] [Automatic Clay Former] SELFTEST ok: planner: the recipe files are there, to find the switched off ones
+1.1.2027 18:09:48 [Notification] [Automatic Clay Former] SELFTEST ok: planner: every recipe finishes with any tool
+1.1.2027 18:09:48 [Notification] [Automatic Clay Former] SELFTEST ok: planner: every recipe takes no more clay than the game's estimate + 1 with any tool
+1.1.2027 18:09:48 [Notification] [Automatic Clay Former] SELFTEST ok: planner: every recipe finishes with only the 1x1 tool
+1.1.2027 18:09:48 [Notification] [Automatic Clay Former] SELFTEST ok: planner: every recipe takes no more clay than the game's estimate + 1 with only the 1x1 tool
+1.1.2027 18:09:48 [Notification] [Automatic Clay Former] SELFTEST ok: planner: each of 500 random shapes finishes with any tool
+1.1.2027 18:09:48 [Notification] [Automatic Clay Former] SELFTEST ok: planner: each of 500 random shapes takes no more clay than the game's estimate + 1 with any tool
+1.1.2027 18:09:48 [Notification] [Automatic Clay Former] SELFTEST ok: mod: runs on the server, its doctor half only beside Vintage Doctor: the mod runs on the server
+1.1.2027 18:09:48 [Notification] [Automatic Clay Former] SELFTEST ok: mod: runs on the server, its doctor half only beside Vintage Doctor: its Vintage Doctor half is there exactly when Vintage Doctor is
+1.1.2027 18:09:48 [Notification] [Automatic Clay Former] SELFTEST ok: planner: the recipe check tells a floating recipe: the floating recipe has its 16 voxels
+1.1.2027 18:09:48 [Notification] [Automatic Clay Former] SELFTEST ok: planner: the recipe check tells a floating recipe: a recipe with nothing on its bottom layer is reported as not finished
+1.1.2027 18:09:48 [Notification] [Automatic Clay Former] SELFTEST ok: planner: the recipe check tells a floating recipe: a recipe with nothing on its bottom layer gets an error that says why
+1.1.2027 18:09:48 [Notification] [Automatic Clay Former] SELFTEST ok: planner: the recipe check tells an empty recipe: a recipe with no voxels is reported as not finished
+1.1.2027 18:09:48 [Notification] [Automatic Clay Former] SELFTEST ok: planner: the recipe check tells an empty recipe: a recipe with no voxels gets an error that says why
+1.1.2027 18:09:48 [Notification] [Automatic Clay Former] SELFTEST ok: planner: the recipe check tells a recipe of the wrong size: a recipe of 8 by 8 by 8 is reported as not finished
+1.1.2027 18:09:48 [Notification] [Automatic Clay Former] SELFTEST ok: planner: the recipe check tells a recipe of the wrong size: a recipe of 8 by 8 by 8 gets an error that says why
+1.1.2027 18:09:48 [Notification] [Automatic Clay Former] SELFTEST ok: server: /clayformer server switches automatic forming off and on for everyone, and keeps it: off: the answer says so
+1.1.2027 18:09:48 [Notification] [Automatic Clay Former] SELFTEST ok: server: /clayformer server switches automatic forming off and on for everyone, and keeps it: off: the mod goes by it
+1.1.2027 18:09:48 [Notification] [Automatic Clay Former] SELFTEST ok: server: /clayformer server switches automatic forming off and on for everyone, and keeps it: off: it is saved
+1.1.2027 18:09:48 [Notification] [Automatic Clay Former] SELFTEST ok: server: /clayformer server switches automatic forming off and on for everyone, and keeps it: off: the next start reads it
+1.1.2027 18:09:48 [Notification] [Automatic Clay Former] SELFTEST ok: server: /clayformer server switches automatic forming off and on for everyone, and keeps it: on: the answer says so
+1.1.2027 18:09:48 [Notification] [Automatic Clay Former] SELFTEST ok: server: /clayformer server switches automatic forming off and on for everyone, and keeps it: on: the mod goes by it
+1.1.2027 18:09:48 [Notification] [Automatic Clay Former] SELFTEST ok: server: /clayformer server switches automatic forming off and on for everyone, and keeps it: on: it is saved
+1.1.2027 18:09:48 [Notification] [Automatic Clay Former] SELFTEST ok: server: /clayformer server switches automatic forming off and on for everyone, and keeps it: without a word it changes over
+1.1.2027 18:09:48 [Notification] [Automatic Clay Former] SELFTEST ok: server: /clayformer server switches automatic forming off and on for everyone, and keeps it: the switch is as it was
+1.1.2027 18:09:48 [Notification] [Automatic Clay Former] SELFTEST ok: server: a broken settings file is left alone, and a missing one written: broken: the default is used, forming is allowed
+1.1.2027 18:09:48 [Notification] [Automatic Clay Former] SELFTEST ok: server: a broken settings file is left alone, and a missing one written: broken: the log has the error
+1.1.2027 18:09:48 [Notification] [Automatic Clay Former] SELFTEST ok: server: a broken settings file is left alone, and a missing one written: broken: what the admin wrote is still there
+1.1.2027 18:09:48 [Notification] [Automatic Clay Former] SELFTEST ok: server: a broken settings file is left alone, and a missing one written: missing: the default is used, forming is allowed
+1.1.2027 18:09:48 [Notification] [Automatic Clay Former] SELFTEST ok: server: a broken settings file is left alone, and a missing one written: missing: the file is there again
+1.1.2027 18:09:48 [Notification] [Automatic Clay Former] SELFTEST ok: doctor: what Vintage Doctor says about the mod, asked at the console: without Vintage Doctor the mod doesn't answer its questions
+1.1.2027 18:09:48 [Notification] [Automatic Clay Former] SELFTEST ok: doctor: what Vintage Doctor says about the mod, asked at the console: it comes to its end
+1.1.2027 18:09:48 [Notification] [Automatic Clay Former] SELFTEST ok: server: a broken settings file is left alone, and a missing one written: it comes to its end
+1.1.2027 18:09:48 [Notification] [Automatic Clay Former] SELFTEST ok: server: /clayformer server switches automatic forming off and on for everyone, and keeps it: it comes to its end
+1.1.2027 18:09:48 [Notification] [Automatic Clay Former] SELFTEST ok: planner: the recipe check tells a recipe of the wrong size: it comes to its end
+1.1.2027 18:09:48 [Notification] [Automatic Clay Former] SELFTEST ok: planner: the recipe check tells an empty recipe: it comes to its end
+1.1.2027 18:09:48 [Notification] [Automatic Clay Former] SELFTEST ok: planner: the recipe check tells a floating recipe: it comes to its end
+1.1.2027 18:09:48 [Notification] [Automatic Clay Former] SELFTEST ok: mod: runs on the server, its doctor half only beside Vintage Doctor: it comes to its end
+1.1.2027 18:09:48 [Notification] [Automatic Clay Former] SELFTEST ok: the mod logged no error since the server started, but for the broken settings file
+1.1.2027 18:09:48 [Notification] [Automatic Clay Former] SELFTEST PASS (40/40)
+1.1.2027 18:09:49 [Notification] Handling Console Command /stop 
+1.1.2027 18:09:49 [Notification] Message to all in group 0: Console Admin commenced a server shutdown
+1.1.2027 18:09:49 [Event] Console Admin shuts down server.
+1.1.2027 18:09:49 [Notification] Server stop requested, begin shutdown sequence. Stop reason: Shutdown via server command
+1.1.2027 18:09:49 [Notification] Server ticking has been suspended
+1.1.2027 18:09:49 [Notification] Entering runphase Shutdown
+1.1.2027 18:09:49 [Event] Mods and systems notified, now saving everything...
+1.1.2027 18:09:49 [Event] It pauses.
+1.1.2027 18:09:49 [Event] One last gaze...
+1.1.2027 18:09:49 [Event] Saved player world data...
+1.1.2027 18:09:49 [Event] Saved map regions...
+1.1.2027 18:09:49 [Event] Then all goes quiet...
+1.1.2027 18:09:49 [Event] Saved map chunks...
+1.1.2027 18:09:49 [Event] The waters recede...
+1.1.2027 18:09:49 [Event] Saved loaded chunks...
+1.1.2027 18:09:49 [Event] The mountains fade...
+1.1.2027 18:09:49 [Event] The dark settles in.
+1.1.2027 18:09:49 [Event] Saved generating chunks...
+1.1.2027 18:09:49 [Event] Saved savegamedata...2
+1.1.2027 18:09:49 [Event] World saved! Saved 56 chunks, 7 mapchunks, 16 mapregions.
+1.1.2027 18:09:49 [Event] It sighs...
+1.1.2027 18:09:49 [Event] Shutting down 10 server threads... 
+1.1.2027 18:09:49 [Event] Killed console thread
+1.1.2027 18:09:49 [Event] Alone again...
+1.1.2027 18:09:49 [Event] All threads gracefully shut down
+1.1.2027 18:09:49 [Event] Time to rest.
+1.1.2027 18:09:49 [Event] Doing last tick...
+1.1.2027 18:09:49 [Event] Stopped the server!
+1.1.2027 18:09:49 [Notification] Shut down command executed

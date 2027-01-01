@@ -1,0 +1,33 @@
+== Automatic Clay Former ==
+• Automatic Clay Former 2.4.2, by demonic69, prescko, rekimchuk13
+  Mod id automaticclayformer; Code mod; runs on: Universal; file automaticclayformer_2.4.2.zip
+  Hold clay near a clay form with a recipe selected and it shapes itself. Uses clay exactly like forming by hand. Range and speed are configurable with /clayformer (/clayformer help lists the commands)
+  Its website (https://github.com/Comp-any/Automatic-Clay-Former-) Find Automatic Clay Former on the Mod DB (https://mods.vintagestory.at/list/mod?text=Automatic%20Clay%20Former)
+✓ Everything it needs is there (1).
+  The game: wants 1.22.0 or newer, this is 1.22.7
+Needed by: Automatic Clay Former Tests
+✓ Its config file(s) read fine: AutomaticClayFormerServer.json
+  If the mod acts oddly after an update, an old config is a common reason: starting it afresh puts every setting back to the mod's defaults (the old file is kept in the doctor's backups).
+  Start AutomaticClayFormerServer.json afresh (the old one is kept) (/doctor fix doctor:reset-config AutomaticClayFormerServer.json)
+• It changes the game's code in 1 place(s), 0 of them shared with other mods
+  BlockEntityClayForm.OnUseOver: runs before it
+  Mods patch the game's own code where it offers no other way in. It is normal, but it is also what breaks first when the game updates, and two mods patching the same place can get in each other's way.
+• Nothing out of the ordinary in what Automatic Clay Former is able to do
+  Read from the mod's files, without running them. These are things its code can do, not things it did wrong: many good mods open a web page or start a program.
+
+== Checks from your mods ==
+✓ Automatic Clay Former: Automatic forming takes clay like forming by hand
+✓ Automatic Clay Former: Players may form clay automatically on this server
+✓ Automatic Clay Former: All 88 clay forming recipes can be finished by automatic forming
+  71.5 clicks on average; the longest is Clay oven, with 266 clicks. Checked in 0.8 s.
+
+== Errors and warnings from Automatic Clay Former ==
+⚠ Automatic Clay Former: Automatic Clay Former couldn't read the server's settings file, so automatic forming is allowed (×2)
+  [Automatic Clay Former] Could not read ModConfig/AutomaticClayFormerServer.json, using default settings: Unexpected end when deserializing object. Path 'AllowAutomaticForming', line 1, position 32.
+  ModConfig/AutomaticClayFormerServer.json isn't valid JSON, so the server uses the default (automatic forming allowed) until it's fixed.
+  → Fix the file, or start it afresh: the mod writes a new one with the default settings at the next start.
+  Start the settings file afresh (/doctor fix automaticclayformer:server-config-unreadable/fix)
+✓ Nothing from Automatic Clay Former in the log this session.
+
+== Next ==
+Switch Automatic Clay Former off (/doctor fix doctor:disable-mod automaticclayformer) A report about Automatic Clay Former (/doctor bugreport automaticclayformer) What would be lost without Automatic Clay Former? (/doctor without automaticclayformer) Every mod at a glance (/doctor mods) Back to the check-up (/doctor)
