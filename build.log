@@ -1,0 +1,29 @@
+  Determining projects to restore...
+  Restored /home/runner/work/Automatic-Clay-Former-/Automatic-Clay-Former-/AutomaticClayFormer.csproj (in 69 ms).
+  AutomaticClayFormer -> /home/runner/work/Automatic-Clay-Former-/Automatic-Clay-Former-/build-out/AutomaticClayFormer.dll
+  Zipping directory "/home/runner/work/Automatic-Clay-Former-/Automatic-Clay-Former-/bin/modstage" to "/home/runner/work/Automatic-Clay-Former-/Automatic-Clay-Former-/release/automaticclayformer_2.4.2.zip".
+  Mod packaged: /home/runner/work/Automatic-Clay-Former-/Automatic-Clay-Former-/release/automaticclayformer_2.4.2.zip
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:05.47
+  Determining projects to restore...
+  Restored /home/runner/work/Automatic-Clay-Former-/Automatic-Clay-Former-/tools/harness/Harness.csproj (in 602 ms).
+  Harness -> /home/runner/work/Automatic-Clay-Former-/Automatic-Clay-Former-/out-beside/built/tools/harness/TestHarness.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:00.76
+  Determining projects to restore...
+  Restored /home/runner/work/Automatic-Clay-Former-/Automatic-Clay-Former-/tests/AutomaticClayFormer.Tests.csproj (in 2 ms).
+  AutomaticClayFormer.Tests -> /home/runner/work/Automatic-Clay-Former-/Automatic-Clay-Former-/out-beside/built/tests/AutomaticClayFormerTests.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:00.31

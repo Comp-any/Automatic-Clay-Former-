@@ -1,0 +1,65 @@
+round: alone, on a new world
+server started: yes
+--- self test ---
+1.1.2027 18:14:45 [Notification] [Automatic Clay Former] SELFTEST note: 88 clay forming recipes are loaded, and worked beside them: switched off: game:recipes/clayforming/bullets.json, 379 voxels
+1.1.2027 18:14:45 [Notification] [Automatic Clay Former] SELFTEST note: world seed 1859683020
+1.1.2027 18:14:46 [Notification] [Automatic Clay Former] SELFTEST note: planner: every recipe with any tool: 89 of 89 finished. Clicks: 6411 together, avg 72.0, max 266. Tool switches: 390. Clay: 89 matched the estimate, 0 used less, 0 used more. 423 ms
+1.1.2027 18:14:47 [Notification] [Automatic Clay Former] SELFTEST note: planner: every recipe with only the 1x1 tool: 89 of 89 finished. Clicks: 26743 together, avg 300.5, max 1684. Tool switches: 0. Clay: 89 matched the estimate, 0 used less, 0 used more. 1070 ms
+1.1.2027 18:14:49 [Notification] [Automatic Clay Former] SELFTEST note: planner: each of 500 random shapes with any tool: 500 of 500 finished. Clicks: 40287 together, avg 80.6, max 226. Tool switches: 4034. Clay: 479 matched the estimate, 21 used less, 0 used more. 1862 ms
+1.1.2027 18:14:49 [Notification] [Automatic Clay Former] SELFTEST note: recipe check, a recipe with no voxels: the recipe has no voxels at all
+1.1.2027 18:14:49 [Notification] [Automatic Clay Former] SELFTEST note: recipe check, a recipe with nothing on its bottom layer: click 9 (remove mode 2 at 10,0,7 (fixes 4)) emptied the form, which makes the game delete it
+1.1.2027 18:14:50 [Notification] [Automatic Clay Former] SELFTEST note: recipe check, a recipe of 8 by 8 by 8: the recipe's shape isn't 16 by 16 by 16 voxels
+1.1.2027 18:14:50 [Notification] [Automatic Clay Former] SELFTEST note: the server's settings file is broken on purpose
+1.1.2027 18:14:52 [Notification] [Automatic Clay Former] SELFTEST PASS (40/40)
+1.1.2027 18:14:52 [Notification] [Automatic Clay Former] SELFTEST ok: doctor: what Vintage Doctor says about the mod, asked at the console: it comes to its end
+1.1.2027 18:14:52 [Notification] [Automatic Clay Former] SELFTEST ok: doctor: what Vintage Doctor says about the mod, asked at the console: without Vintage Doctor the mod doesn't answer its questions
+1.1.2027 18:14:52 [Notification] [Automatic Clay Former] SELFTEST ok: mod: runs on the server, its doctor half only beside Vintage Doctor: it comes to its end
+1.1.2027 18:14:52 [Notification] [Automatic Clay Former] SELFTEST ok: mod: runs on the server, its doctor half only beside Vintage Doctor: its Vintage Doctor half is there exactly when Vintage Doctor is
+1.1.2027 18:14:52 [Notification] [Automatic Clay Former] SELFTEST ok: mod: runs on the server, its doctor half only beside Vintage Doctor: the mod runs on the server
+1.1.2027 18:14:52 [Notification] [Automatic Clay Former] SELFTEST ok: planner: each of 500 random shapes finishes with any tool
+1.1.2027 18:14:52 [Notification] [Automatic Clay Former] SELFTEST ok: planner: each of 500 random shapes takes no more clay than the game's estimate + 1 with any tool
+1.1.2027 18:14:52 [Notification] [Automatic Clay Former] SELFTEST ok: planner: every recipe finishes with any tool
+1.1.2027 18:14:52 [Notification] [Automatic Clay Former] SELFTEST ok: planner: every recipe finishes with only the 1x1 tool
+1.1.2027 18:14:52 [Notification] [Automatic Clay Former] SELFTEST ok: planner: every recipe takes no more clay than the game's estimate + 1 with any tool
+1.1.2027 18:14:52 [Notification] [Automatic Clay Former] SELFTEST ok: planner: every recipe takes no more clay than the game's estimate + 1 with only the 1x1 tool
+1.1.2027 18:14:52 [Notification] [Automatic Clay Former] SELFTEST ok: planner: the game has clay forming recipes
+1.1.2027 18:14:52 [Notification] [Automatic Clay Former] SELFTEST ok: planner: the recipe check tells a floating recipe: a recipe with nothing on its bottom layer gets an error that says why
+1.1.2027 18:14:52 [Notification] [Automatic Clay Former] SELFTEST ok: planner: the recipe check tells a floating recipe: a recipe with nothing on its bottom layer is reported as not finished
+1.1.2027 18:14:52 [Notification] [Automatic Clay Former] SELFTEST ok: planner: the recipe check tells a floating recipe: it comes to its end
+1.1.2027 18:14:52 [Notification] [Automatic Clay Former] SELFTEST ok: planner: the recipe check tells a floating recipe: the floating recipe has its 16 voxels
+1.1.2027 18:14:52 [Notification] [Automatic Clay Former] SELFTEST ok: planner: the recipe check tells a recipe of the wrong size: a recipe of 8 by 8 by 8 gets an error that says why
+1.1.2027 18:14:52 [Notification] [Automatic Clay Former] SELFTEST ok: planner: the recipe check tells a recipe of the wrong size: a recipe of 8 by 8 by 8 is reported as not finished
+1.1.2027 18:14:52 [Notification] [Automatic Clay Former] SELFTEST ok: planner: the recipe check tells a recipe of the wrong size: it comes to its end
+1.1.2027 18:14:52 [Notification] [Automatic Clay Former] SELFTEST ok: planner: the recipe check tells an empty recipe: a recipe with no voxels gets an error that says why
+1.1.2027 18:14:52 [Notification] [Automatic Clay Former] SELFTEST ok: planner: the recipe check tells an empty recipe: a recipe with no voxels is reported as not finished
+1.1.2027 18:14:52 [Notification] [Automatic Clay Former] SELFTEST ok: planner: the recipe check tells an empty recipe: it comes to its end
+1.1.2027 18:14:52 [Notification] [Automatic Clay Former] SELFTEST ok: planner: the recipe files are there, to find the switched off ones
+1.1.2027 18:14:52 [Notification] [Automatic Clay Former] SELFTEST ok: server: /clayformer server switches automatic forming off and on for everyone, and keeps it: it comes to its end
+1.1.2027 18:14:52 [Notification] [Automatic Clay Former] SELFTEST ok: server: /clayformer server switches automatic forming off and on for everyone, and keeps it: off: it is saved
+1.1.2027 18:14:52 [Notification] [Automatic Clay Former] SELFTEST ok: server: /clayformer server switches automatic forming off and on for everyone, and keeps it: off: the answer says so
+1.1.2027 18:14:52 [Notification] [Automatic Clay Former] SELFTEST ok: server: /clayformer server switches automatic forming off and on for everyone, and keeps it: off: the mod goes by it
+1.1.2027 18:14:52 [Notification] [Automatic Clay Former] SELFTEST ok: server: /clayformer server switches automatic forming off and on for everyone, and keeps it: off: the next start reads it
+1.1.2027 18:14:52 [Notification] [Automatic Clay Former] SELFTEST ok: server: /clayformer server switches automatic forming off and on for everyone, and keeps it: on: it is saved
+1.1.2027 18:14:52 [Notification] [Automatic Clay Former] SELFTEST ok: server: /clayformer server switches automatic forming off and on for everyone, and keeps it: on: the answer says so
+1.1.2027 18:14:52 [Notification] [Automatic Clay Former] SELFTEST ok: server: /clayformer server switches automatic forming off and on for everyone, and keeps it: on: the mod goes by it
+1.1.2027 18:14:52 [Notification] [Automatic Clay Former] SELFTEST ok: server: /clayformer server switches automatic forming off and on for everyone, and keeps it: the switch is as it was
+1.1.2027 18:14:52 [Notification] [Automatic Clay Former] SELFTEST ok: server: /clayformer server switches automatic forming off and on for everyone, and keeps it: without a word it changes over
+1.1.2027 18:14:52 [Notification] [Automatic Clay Former] SELFTEST ok: server: a broken settings file is left alone, and a missing one written: broken: the default is used, forming is allowed
+1.1.2027 18:14:52 [Notification] [Automatic Clay Former] SELFTEST ok: server: a broken settings file is left alone, and a missing one written: broken: the log has the error
+1.1.2027 18:14:52 [Notification] [Automatic Clay Former] SELFTEST ok: server: a broken settings file is left alone, and a missing one written: broken: what the admin wrote is still there
+1.1.2027 18:14:52 [Notification] [Automatic Clay Former] SELFTEST ok: server: a broken settings file is left alone, and a missing one written: it comes to its end
+1.1.2027 18:14:52 [Notification] [Automatic Clay Former] SELFTEST ok: server: a broken settings file is left alone, and a missing one written: missing: the default is used, forming is allowed
+1.1.2027 18:14:52 [Notification] [Automatic Clay Former] SELFTEST ok: server: a broken settings file is left alone, and a missing one written: missing: the file is there again
+1.1.2027 18:14:52 [Notification] [Automatic Clay Former] SELFTEST ok: the mod logged no error since the server started, but for the broken settings file
+--- errors and exceptions (all mods) ---
+1.1.2027 18:14:50 [Error] [Automatic Clay Former] Could not read ModConfig/AutomaticClayFormerServer.json, using default settings: Unexpected end when deserializing object. Path 'AllowAutomaticForming', line 1, position 32.
+--- the mod's lines ---
+1.1.2027 18:14:06 [Notification] Mods, sorted by dependency: game, automaticclayformer, testharness, creative, survival, automaticclayformertests
+1.1.2027 18:14:06 [Notification] External Origins in load order: modorigin@~/vsgame/assets/creative/, modorigin@~/vsgame/assets/survival/, mod@automaticclayformer_2.4.2.zip, mod@tests.zip
+1.1.2027 18:14:18 [Notification]     Mod 'automaticclayformer_2.4.2.zip' (automaticclayformer):
+1.1.2027 18:14:18 [Notification]         AutomaticClayFormer.ClayFormerModSystem
+1.1.2027 18:14:18 [Notification]     Mod 'tests.zip' (automaticclayformertests):
+1.1.2027 18:14:18 [Notification]         AutomaticClayFormer.Tests.ClayFormerTests
+1.1.2027 18:14:50 [Notification] Automatic clay forming is now off for everyone on this server. (Players on versions before 2.3.0 don't know this switch; it's kept in ModConfig/AutomaticClayFormerServer.json.)
+1.1.2027 18:14:50 [Notification] Automatic clay forming is now off for everyone on this server. (Players on versions before 2.3.0 don't know this switch; it's kept in ModConfig/AutomaticClayFormerServer.json.)
+1.1.2027 18:14:50 [Error] [Automatic Clay Former] Could not read ModConfig/AutomaticClayFormerServer.json, using default settings: Unexpected end when deserializing object. Path 'AllowAutomaticForming', line 1, position 32.
