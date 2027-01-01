@@ -6,4 +6,5 @@ namespace AutomaticClayFormer.Tests;
 public sealed class ClayFormerTests : TestMod
 {
     public override string Of => "automaticclayformer";
+    public override void After(Ctx c) => DoctorTests.NoOtherError(c);
 }
