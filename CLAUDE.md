@@ -51,16 +51,23 @@ files, checks the texts (`tools/check_lang.py`: every text the code or `vintaged
 right number of `{n}`, no character the game's font can't draw (`tools/game-font-chars.txt`, a copy of Base's; `// font-ok: why`
 on a line lets it be, as for the card marks Vintage Doctor reads and draws itself), no `<word>` the game would take for a tag) and what gets published (`tools/check_release.py`: only modinfo.json keys the game knows,
 demonic69 first, the release notes' version, and with `--zip` the zip's name and contents; the csproj reads the version
-from modinfo.json), runs `tests/PlannerTests`, then runs a real server with the mod and Vintage Doctor (downloaded
-`.github/scripts/get-doctor.sh`) and drives `/doctor ...` from its console (2.4.0+). Everything is pushed to the branch
-**`ci-results-<branch>`** (build.log, test.log, server-console.log with the doctor's answers, server-test.txt with
-PASS/FAIL lines, server-main.log, the zip): `git fetch origin ci-results-<branch>` then `git show FETCH_HEAD:server-test.txt`.
-That works even when the API can't reach this repository (see above). A failing step also puts the end of its output
-into an annotation.
+from modinfo.json), then runs the self tests on a real server, twice in the same world: the mod alone, and with Vintage
+Doctor beside it. Everything is pushed to the branch **`ci-results-<branch>`** (build.log, `alone/` and `doctor/` with
+summary.txt, verdict.txt and the server's logs, doctor-version.txt, the zip): `git fetch origin ci-results-<branch>` then
+`git show FETCH_HEAD:doctor/summary.txt`.
+That works even when the API can't reach this repository (see above). Failed checks are annotations on the run too.
+
+**The self tests** (2027-01-01) are a mod of their own, `tests/`, that `tools/harness` (Base's, as are `smoke.sh` and
+`modcfg.py`: change those in Base, then sync) runs with `/selftest`. Neither is ever in the release; `build.sh` checks the zip.
+Lua tests are in `tests/assets/automaticclayformertests/config/selftest/`: `planner.lua` (recipes that can't be finished),
+`server.lua` (the server's switch, its settings file, what Vintage Doctor answers at the console), `mod.lua`. C# is in `tests/src/`:
+`PlannerTests.cs` (every clay forming recipe of the game, also with only the 1x1 tool, and 500 random shapes), `DoctorTests.cs`
+(no error of the mod in the whole log; a test that causes one on purpose says so with the note it looks for). In a session
+with Base: `tools/server/try.py <this folder> [doctor] [only="words"]`, and `tools/before-push.py <this folder> doctor` before a push.
 
 **Vintage Doctor** (`src/DoctorBridge.cs`, `assets/automaticclayformer/config/vintagedoctor.json`): over the event bus
 only, no DLL reference. Its API is in the private repo Comp-any/Vintage-Doctor, `docs/api.md`. A new check needs a line
-in the server test's `check` list when the server can show it; the player's half (the window, client cards and fixes)
+in the test "doctor: what Vintage Doctor says about the mod" (`server.lua`) when the server can show it; the player's half (the window, client cards and fixes)
 can't be run in CI, so ask the user to look.
 
 **Publishing:** a push to `main` whose `modinfo.json` version has no release yet publishes it by itself once it has
